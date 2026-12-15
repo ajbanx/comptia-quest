@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<!-- saved from url=(0086)https://pria.praxislxp.com/uploads/6b0e0ed2113e96e3d60dd492/a_plus_core1_quest_v3.html -->
+<html lang="en" style="--fs: 18px;"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A+ Core 1 Quest</title>
+<style>
+:root{
+  --bg:#f4f1ea;--card:#ffffff;--ink:#26323a;--soft:#5f6b73;--accent:#2f6f8f;--accent2:#6aa58a;
+  --warm:#f0c987;--calm:#ebf0ee;--ok:#2f8f6b;--oops:#b5835a;--line:#d8dfdc;--radius:18px;
+  --fs:18px;
+}
+body.dark{--bg:#141d24;--card:#1e2b35;--ink:#e8f0f4;--soft:#a6b8c2;--calm:#26394a;--line:#35495a;--accent:#6fb1d6;--accent2:#7cc4a2;--warm:#d9b86c}
+body.dys{font-family:"Atkinson Hyperlegible","Verdana",sans-serif;letter-spacing:.03em;line-height:1.7}
+*{box-sizing:border-box}
+html{font-size:var(--fs)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55;min-height:100vh}
+header{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;padding:.8rem 1rem;background:var(--card);border-bottom:2px solid var(--line);position:sticky;top:0;z-index:5}
+header h1{font-size:1.15rem;margin:0;cursor:pointer}
+.stats{display:flex;gap:.5rem;flex-wrap:wrap}
+.pill{background:var(--calm);border-radius:999px;padding:.3rem .8rem;font-weight:600;font-size:.85rem}
+main{max-width:760px;margin:0 auto;padding:1rem}
+.card{background:var(--card);border:2px solid var(--line);border-radius:var(--radius);padding:1.1rem;margin-bottom:1rem}
+button{font:inherit;cursor:pointer;border:none;border-radius:14px;padding:.85rem 1.1rem;min-height:48px;background:var(--accent);color:#fff;font-weight:600}
+button:hover{filter:brightness(1.08)}
+button:disabled{cursor:default;filter:none}
+button:focus-visible,.opt:focus-visible,select:focus-visible,summary:focus-visible{outline:4px solid var(--warm);outline-offset:2px}
+button.ghost{background:var(--calm);color:var(--ink)}
+button.big{width:100%;margin-top:.6rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:.8rem}
+.chap{text-align:left;background:var(--card);color:var(--ink);border:2px solid var(--line);padding:1rem;display:flex;flex-direction:column;gap:.35rem}
+.chap .ico{font-size:2rem}
+.chap small{color:var(--soft);font-weight:500}
+.bar{height:12px;background:var(--calm);border-radius:999px;overflow:hidden}
+.bar>i{display:block;height:100%;background:var(--accent2);width:0;transition:width .4s}
+.timerwrap{display:flex;align-items:center;gap:.7rem;margin:.5rem 0}
+.timerwrap .bar{flex:1}
+.timerwrap .bar>i{background:var(--accent);transition:width 1s linear}
+.q{font-size:1.2rem;font-weight:700;margin:.6rem 0 1rem}
+.opt{display:block;width:100%;text-align:left;background:var(--calm);color:var(--ink);border:2px solid var(--line);border-radius:14px;padding:.9rem 1rem;margin:.5rem 0;font-weight:500;min-height:52px}
+.opt.right{border-color:var(--ok);background:#e3f4ec;color:#1d3d31}
+.opt.miss{border-color:var(--oops);background:#f7ede2;color:#4a3320}
+body.dark .opt.right{background:#1f4033;color:#d8f0e4}body.dark .opt.miss{background:#40301f;color:#f3e2cc}
+.explain{border-left:6px solid var(--accent2);background:var(--calm);padding:.9rem 1rem;border-radius:12px;margin-top:1rem}
+.explain.softmiss{border-left-color:var(--warm)}
+.memory{margin-top:.6rem;font-weight:600}
+.row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+.badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:.6rem}
+.badge{background:var(--calm);border-radius:14px;padding:.7rem;text-align:center;font-size:.85rem}
+.badge.locked{opacity:.4;filter:grayscale(1)}
+.badge .b{font-size:2rem}
+.illus{background:var(--calm);border-radius:14px;padding:.6rem;margin:.6rem 0;text-align:center}
+.illus svg{max-width:100%;height:auto}
+.center{text-align:center}
+.big-emoji{font-size:3rem}
+.toast{position:fixed;left:50%;bottom:1.2rem;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:.8rem 1.2rem;border-radius:14px;z-index:20;max-width:90vw;display:none}
+.settings label{display:flex;gap:.6rem;align-items:center;margin:.55rem 0;flex-wrap:wrap}
+.settings input[type=checkbox]{width:22px;height:22px}
+.settings select{font:inherit;padding:.4rem;border-radius:10px}
+body.reduce *{transition:none!important;animation:none!important}
+body.focus header .stats{display:none}
+@keyframes pop{0%{transform:scale(.8);opacity:0}100%{transform:scale(1);opacity:1}}
+.pop{animation:pop .35s ease-out}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--warm);color:#000;padding:.5rem;z-index:30}
+.errbox{background:#fff3e0;border:2px solid #e0a040;color:#4a3320;border-radius:12px;padding:.8rem;margin:.6rem 0;font-size:.85rem}
+details summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
+</style>
+</head>
+<body>
+<a class="skip" href="https://pria.praxislxp.com/uploads/6b0e0ed2113e96e3d60dd492/a_plus_core1_quest_v3.html#app">Skip to content</a>
+<header>
+  <h1 id="homeLink" tabindex="0" role="button" aria-label="Go to chapter map">🧭 A+ Core 1 Quest</h1>
+  <div class="stats" aria-live="polite">
+    <span class="pill" id="sPts">⭐ 0</span>
+    <span class="pill" id="sStreak">🔥 0 days</span>
+    <span class="pill" id="sBadges">🏅 0</span>
+  </div>
+  <button class="ghost" id="btnSettings" aria-label="Open comfort settings">⚙️ Comfort</button>
+</header>
+<main id="app" tabindex="-1"><div class="card"><h2 style="margin-top:0">Pick a chapter</h2><p>Choose a full round of 10 questions or a Quick 5. There is no rush. Wrong answers just teach you something.</p><div class="bar" aria-hidden="true"><i style="width:0%"></i></div><small>0 of 9 chapters passed</small></div><div class="grid"><button class="chap" data-open="0"><span class="ico" aria-hidden="true">🧑‍💻</span><b>1.0 What Does an IT Specialist Do?</b><small>The job, safety, communication, and the troubleshooting routine you will use forever.</small><span class="bar" aria-hidden="true"><i style="width:0%"></i></span><small>Best: 0 of 10 · 20 questions</small></button><button class="chap" data-open="1"><span class="ico" aria-hidden="true">🔌</span><b>2.0 Installing Motherboards and Connectors</b><small>Form factors, sockets, RAM, expansion slots, storage connectors, and firmware.</small><span class="bar" aria-hidden="true"><i style="width:0%"></i></span><small>Best: 0 of 10 · 20 questions</small></button><button class="chap" data-open="2"><span class="ico" aria-hidden="true">🧩</span><b>3.0 Installing System Devices</b><small>Power supplies, storage, RAID, cooling, peripherals, and expansion cards.</small><span class="bar" aria-hidden="true"><i style="width:0%"></i></span><small>Best: 0 of 10 · 20 questions</small></button><button class="chap" data-open="3"><span class="ico" aria-hidden="true">🛠️</span><b>4.0 Troubleshooting PC Hardware</b><small>Symptoms, POST and beep codes, power, RAM, storage, display and cooling problems, and the tools that find them.</small><span class="bar" aria-hidden="true"><i style="width:0%"></i></span><small>Best: 0 of 10 · 20 questions</small></button><button class="chap" data-open="4"><span class="ico" aria-hidden="true">🌐</span><b>5.0 Local Networking</b><small>Cables, connectors, switches, routers, Wi-Fi standards, ports, and the tools that test them.</small><span class="bar" aria-hidden="true"><i style="width:0%"></i></span><small>Best: 0 of 10 · 20 questions</small></button><button class="chap" data-open="5"><span class="ico" aria-hidden="true">📡</span><b>6.0 Addressing and Internet Connections</b><small>IP addresses, DHCP, DNS, subnets, IPv6, and how homes and offices reach the internet.</small><span class="bar" aria-hidden="true"><i style="width:0%"></i></span><small>Best: 0 of 10 · 20 questions</small></button><button class="chap" data-open="6"><span class="ico" aria-hidden="true">🗄️</span><b>7.0 Supporting Network Services</b><small>Servers, DHCP and DNS, VPNs and proxies, email ports, internet appliances, IoT, and SOHO setup.</small><span class="bar" aria-hidden="true"><i style="width:0%"></i></span><small>Best: 0 of 10 · 20 questions</small></button><button class="chap" data-open="7"><span class="ico" aria-hidden="true">☁️</span><b>8.0 Virtualization and Cloud Concepts</b><small>Hypervisors, virtual machines, snapshots, and the cloud service and deployment models.</small><span class="bar" aria-hidden="true"><i style="width:0%"></i></span><small>Best: 0 of 10 · 20 questions</small></button><button class="chap" data-open="8"><span class="ico" aria-hidden="true">📱</span><b>9.0 Mobile Devices</b><small>Laptops, phones and tablets: displays, batteries, connections, accessories, and common fixes.</small><span class="bar" aria-hidden="true"><i style="width:0%"></i></span><small>Best: 0 of 10 · 20 questions</small></button></div><div class="card" style="margin-top:1rem"><h2 style="margin-top:0">Badges</h2><div class="badges"><div class="badge locked"><div class="b" aria-hidden="true">🌱</div><b>First Steps</b><br>Finish any round</div><div class="badge locked"><div class="b" aria-hidden="true">💎</div><b>Perfect Round</b><br>Get every question right</div><div class="badge locked"><div class="b" aria-hidden="true">🔥</div><b>3-Day Streak</b><br>Play 3 days in a row</div><div class="badge locked"><div class="b" aria-hidden="true">⭐</div><b>500 Points</b><br>Earn 500 points</div><div class="badge locked"><div class="b" aria-hidden="true">⚡</div><b>Quick Thinker</b><br>Finish a Quick 5 round</div><div class="badge locked"><div class="b" aria-hidden="true">🔄</div><b>Second Wind</b><br>Clear a Redemption Round</div><div class="badge locked"><div class="b" aria-hidden="true">🧭</div><b>Halfway</b><br>Pass 5 chapters</div><div class="badge locked"><div class="b" aria-hidden="true">🏆</div><b>Quest Complete</b><br>Pass all 10 chapters</div></div></div></main>
+<div class="toast" id="toast" role="status"></div>
+
+<!-- Each chapter is its own script so one mistake cannot blank the page -->
+<script>
+var CHAPTERS=[];var LOADERRS=[];
+function addChapter(c){try{if(!c||!c.id||!c.questions||!c.questions.length)throw new Error('empty chapter');CHAPTERS.push(c)}catch(e){LOADERRS.push(String(e))}}
+</script>
+<script>
+try{addChapter({
+ id:"c1",num:"1.0",icon:"🧑‍💻",title:"What Does an IT Specialist Do?",
+ blurb:"The job, safety, communication, and the troubleshooting routine you will use forever.",
+ illusAlt:"Six step ladder: identify, theory, test, plan, verify, document",
+ illus:'<svg viewBox="0 0 320 150" width="320" role="img" aria-label="Six troubleshooting steps"><g font-family="sans-serif" font-size="11" text-anchor="middle"><rect x="4" y="100" width="48" height="40" rx="6" fill="#6aa58a"/><text x="28" y="124">1 Identify</text><rect x="56" y="82" width="48" height="58" rx="6" fill="#9cc2a8"/><text x="80" y="115">2 Theory</text><rect x="108" y="64" width="48" height="76" rx="6" fill="#f0c987"/><text x="132" y="106">3 Test</text><rect x="160" y="46" width="48" height="94" rx="6" fill="#e3b07a"/><text x="184" y="97">4 Plan</text><rect x="212" y="28" width="48" height="112" rx="6" fill="#8fb8d4"/><text x="236" y="88">5 Verify</text><rect x="264" y="10" width="52" height="130" rx="6" fill="#2f6f8f"/><text x="290" y="80" fill="#fff">6 Document</text></g></svg>',
+ lesson:[
+  "An IT specialist installs, supports, and fixes technology for people.",
+  "Soft skills matter: listen, stay calm, be respectful, and explain things simply.",
+  "ESD stands for electrostatic discharge. Use an ESD strap to protect parts from static.",
+  "People feel static at about 3,000 volts, but parts can be damaged at about 10 volts.",
+  "Troubleshooting steps: one, identify the problem. Two, make a theory. Three, test the theory. Four, make a plan and fix it. Five, verify the fix and prevent repeats. Six, document everything.",
+  "An SDS, or Safety Data Sheet, explains chemical hazards. An SLA, or Service Level Agreement, sets response times.",
+  "PII is personally identifiable information. Protect it. Follow the acceptable use policy, or AUP."
+ ],
+ questions:[
+  {q:"What is the FIRST step of the CompTIA troubleshooting methodology?",o:["Establish a theory of probable cause","Identify the problem","Document findings","Implement the solution"],a:1,e:"You always start by gathering information: ask questions, check for recent changes, and duplicate the problem if you can.",m:"Step 1 = Identify. Ask before you act."},
+  {q:"What is the LAST step of the troubleshooting methodology?",o:["Verify full system functionality","Test the theory","Document findings, actions, and outcomes","Identify the problem"],a:2,e:"Writing down what you found and did helps future technicians and creates a record.",m:"Last step = Document."},
+  {q:"Step 2 of the CompTIA troubleshooting process is:",o:["Test the theory","Establish a theory of probable cause","Verify full functionality","Establish a plan of action"],a:1,e:"Order: 1 Identify, 2 Theory, 3 Test, 4 Plan and implement, 5 Verify and prevent, 6 Document.",m:"1 Identify, 2 Theory, 3 Test, 4 Plan, 5 Verify, 6 Document."},
+  {q:"You tested a theory and it was wrong. What is the next step?",o:["Close the ticket","Establish a new theory or escalate","Replace everything","Ignore it"],a:1,e:"If the theory fails, form a new one. If you are stuck, escalate to someone with more experience.",m:"Wrong theory? New theory or escalate."},
+  {q:"After fixing a problem, what should you do BEFORE documenting?",o:["Verify full system functionality and apply preventive measures","Delete the logs","Walk away","Reinstall the OS"],a:0,e:"Confirm everything works, then take steps so it does not happen again. Then document.",m:"Verify, prevent, then document."},
+  {q:"What does the acronym ESD stand for?",o:["Electronic Storage Device","Electrostatic Discharge","Extended System Driver","Electrical Surge Defense"],a:1,e:"ESD is the sudden flow of static electricity between two objects. It can silently damage chips.",m:"ESD = Electro-Static Discharge."},
+  {q:"Humans feel static at roughly 3,000 volts. About how little voltage can damage a component?",o:["About 10 volts","About 500 volts","About 12,000 volts","About 120,000 volts"],a:0,e:"Components can be damaged by static as low as about 10 volts, far below what you can feel.",m:"You feel 3,000 V. Parts break near 10 V."},
+  {q:"Which acronym describes a document that lists a chemical's hazards and safe handling?",o:["SDS","SLA","SSD","SNMP"],a:0,e:"SDS (Safety Data Sheet, formerly MSDS) covers hazards, first aid, handling and disposal.",m:"SDS = Safety Data Sheet."},
+  {q:"Which type of fire extinguisher is used on ordinary combustibles such as paper and wood?",o:["Class A","Class B","Class C","Class K"],a:0,e:"A = Ash (paper, wood). B = Barrels (flammable liquids). C = Current (electrical). K = Kitchen (grease).",m:"A-B-C-K: Ash, Barrel, Current, Kitchen."},
+  {q:"Which type of fire extinguisher is best for electrical equipment fires?",o:["Class A (water)","Class C","Class D","Any foam spray"],a:1,e:"Class C is designed for electrical fires. Water on live electronics can cause shock.",m:"C for Current."},
+  {q:"What does SLA stand for in IT support?",o:["Secure Login Access","Service Level Agreement","System Load Average","Storage Logic Array"],a:1,e:"An SLA sets response and resolution times, for example critical issues answered within 1 hour.",m:"SLA = promised response times."},
+  {q:"Which is an example of PII that you must protect?",o:["A printer model number","A customer's home address and date of birth","The office Wi-Fi name","A monitor size"],a:1,e:"PII (Personally Identifiable Information) can identify a person. Handle it per company policy and law.",m:"PII = Personally Identifiable Information."},
+  {q:"Which document tracks who handled evidence, and when, so it can be trusted later?",o:["Chain of custody","Bill of materials","Acceptable use policy","Service ticket only"],a:0,e:"Chain of custody records every person who handled evidence, with dates and times.",m:"Chain of custody = who had it, and when."},
+  {q:"What does AUP stand for?",o:["Automatic Update Protocol","Acceptable Use Policy","Authorized User Password","Advanced Utility Program"],a:1,e:"An AUP spells out what users may and may not do with company systems and data.",m:"AUP = Acceptable Use Policy."},
+  {q:"A customer is upset and talking fast. What is the BEST first response?",o:["Interrupt to explain the fix","Listen actively and stay calm","Tell them it is user error","Transfer them immediately"],a:1,e:"Active listening builds trust. Let them finish, then restate the problem to confirm you understand.",m:"Listen first, fix second."},
+  {q:"A user reports the printer is broken. Which question BEST helps you identify the problem?",o:["Did you try turning it off and on?","What exactly happens, and when did it start?","Who installed it?","Do you have a newer printer?"],a:1,e:"Open-ended questions gather symptoms and timing. Also ask what changed recently.",m:"Ask open questions: what, when, what changed?"},
+  {q:"Before opening a desktop PC case, what should you do first?",o:["Disconnect power and unplug it","Remove the RAM","Spray with compressed air","Turn on the monitor"],a:0,e:"Unplug the power cable first. Then hold the power button to drain leftover charge.",m:"Power off, unplug, then open."},
+  {q:"What is the safest way to lift a heavy server or box?",o:["Bend at the waist","Bend your knees and lift with your legs","Twist while lifting","Lift alone no matter what"],a:1,e:"Keep your back straight and use leg muscles. Ask for help if it is too heavy.",m:"Lift with your legs, not your back."},
+  {q:"What does duplicate the problem help you do?",o:["Copy files","Confirm the issue and learn what triggers it","Create backups","Replace hardware"],a:1,e:"If you can make the problem happen again, you can test fixes more reliably.",m:"Reproduce it to understand it."},
+  {q:"What is the purpose of a trouble ticket?",o:["To track a problem and its resolution","To bill the customer","To update the BIOS","To install software"],a:0,e:"Tickets record who reported what, what was done, and the result.",m:"Ticket = a trail of the work."}
+ ]
+})}catch(e){LOADERRS.push("c1: "+e)}
+</script>
+<script>
+try{addChapter({
+ id:"c2",num:"2.0",icon:"🔌",title:"Installing Motherboards and Connectors",
+ blurb:"Form factors, sockets, RAM, expansion slots, storage connectors, and firmware.",
+ illusAlt:"Motherboard sketch with CPU socket, RAM slots, PCIe slot, SATA ports and 24-pin power connector",
+ illus:'<svg viewBox="0 0 320 170" width="320" role="img" aria-label="Motherboard layout"><rect x="6" y="6" width="308" height="158" rx="10" fill="#6aa58a" opacity=".35" stroke="#2f6f8f" stroke-width="2"/><g font-family="sans-serif" font-size="10" text-anchor="middle"><rect x="40" y="30" width="60" height="60" rx="6" fill="#2f6f8f"/><text x="70" y="64" fill="#fff">CPU</text><text x="70" y="104">socket</text><g fill="#f0c987"><rect x="130" y="24" width="10" height="70"/><rect x="146" y="24" width="10" height="70"/><rect x="162" y="24" width="10" height="70"/><rect x="178" y="24" width="10" height="70"/></g><text x="159" y="108">RAM slots</text><rect x="30" y="125" width="150" height="14" rx="4" fill="#e3b07a"/><text x="105" y="153">PCIe x16 slot</text><rect x="215" y="30" width="45" height="14" rx="3" fill="#8fb8d4"/><rect x="215" y="48" width="45" height="14" rx="3" fill="#8fb8d4"/><text x="238" y="78">SATA</text><rect x="268" y="90" width="38" height="50" rx="4" fill="#d9a066"/><text x="287" y="152">24-pin PWR</text></g></svg>',
+ lesson:[
+  "Form factors set board size: ATX is full size, micro ATX is smaller, and mini ITX is tiny.",
+  "The CPU socket must match the processor. LGA means the pins are on the board.",
+  "DDR3 DIMMs have 240 pins. DDR4 and DDR5 DIMMs both have 288 pins, but the notch is in a different place.",
+  "Laptop SODIMMs: DDR3 has 204 pins, DDR4 has 260, DDR5 has 262.",
+  "PCIe uses lanes: x1, x4, x8, x16. A small card fits in a bigger slot.",
+  "Power: a 24-pin cable feeds the board, and a 4 or 8 pin cable feeds the CPU.",
+  "UEFI replaced legacy BIOS. POST is the power-on self-test. TPM holds security keys."
+ ],
+ questions:[
+  {q:"Which motherboard form factor is the smallest of these?",o:["ATX","Micro ATX","Mini ITX","Extended ATX"],a:2,e:"Mini ITX boards are about 6.7 by 6.7 inches, ideal for small builds.",m:"Mini ITX = mini size."},
+  {q:"How many pins does a DDR4 desktop DIMM have?",o:["168","184","240","288"],a:3,e:"DDR4 DIMM = 288 pins. DDR3 = 240 pins. DDR5 DIMM is also 288, but the notch sits in a different place.",m:"DDR3 = 240, DDR4 = 288, DDR5 = 288 (different notch)."},
+  {q:"How many pins does a DDR4 SODIMM (laptop memory) have?",o:["204","260","288","240"],a:1,e:"DDR4 SODIMM = 260 pins. DDR3 SODIMM = 204. DDR5 SODIMM = 262.",m:"SODIMM: DDR3 204, DDR4 260, DDR5 262."},
+  {q:"Which memory type is NOT compatible with DDR4 slots?",o:["DDR4 DIMM","DDR5 DIMM","A DDR4 DIMM of a different brand","A matching DDR4 pair"],a:1,e:"DDR4 and DDR5 have different notch positions and voltages, so they will not fit or work.",m:"Check the notch. DDR4 is not DDR5."},
+  {q:"What does dual-channel memory require?",o:["One large module","Matching modules in the correct paired slots","Different speeds","ECC only"],a:1,e:"Pairs of matching sticks in the correct slots (often the same color) double the memory path.",m:"Match the pair, match the color."},
+  {q:"What does ECC memory do?",o:["Overclocks the CPU","Detects and corrects some memory errors","Cools RAM","Doubles capacity"],a:1,e:"Error-correcting code memory is used in servers where data accuracy is critical.",m:"ECC = error check and correct."},
+  {q:"What does PCIe stand for?",o:["Personal Computer Internal Express","Peripheral Component Interconnect Express","Portable Chip Interface Enhanced","Parallel Connector for Internal Equipment"],a:1,e:"PCI Express uses serial lanes. More lanes means more bandwidth: x1, x4, x8, x16.",m:"PCIe = Peripheral Component Interconnect Express."},
+  {q:"A card needs a x4 PCIe link. Which statement is true?",o:["It cannot go in a x16 slot","It can physically fit in a x16 slot","It only works in x1","PCIe cards are not size flexible"],a:1,e:"Larger slots accept smaller cards. A x4 card in a x16 slot works but uses only 4 lanes.",m:"Small card in a big slot works. Not the reverse."},
+  {q:"Which slot is typically used for a dedicated graphics card?",o:["PCIe x16","SATA","PCI x1","USB"],a:0,e:"PCIe x16 offers the most bandwidth for graphics cards.",m:"GPU goes in x16."},
+  {q:"How many pins is the standard ATX main motherboard power connector?",o:["8","24 (20 plus 4)","12","40"],a:1,e:"The ATX main connector is 24 pins, often a 20+4 detachable. A separate 4/8-pin plug feeds the CPU.",m:"24 for the board, 4/8 for the CPU."},
+  {q:"Which interface connects an NVMe SSD directly to the motherboard in a small slot?",o:["M.2","IDE","Floppy","PS/2"],a:0,e:"M.2 slots can carry NVMe (PCIe) or SATA drives. NVMe is much faster.",m:"M.2 NVMe = tiny and speedy."},
+  {q:"Which SATA revision runs at 6 Gbps, about 600 MB/s?",o:["SATA I","SATA II","SATA III","SATA 0"],a:2,e:"SATA I = 1.5 Gbps, SATA II = 3 Gbps, SATA III = 6 Gbps.",m:"SATA III = 6 Gbps."},
+  {q:"A SATA drive needs which two cables?",o:["One data cable and one power cable","Only a data cable","Two data cables","Only a power cable"],a:0,e:"SATA has a 7-pin data cable and a 15-pin power connector. The drive needs both.",m:"SATA = data + power."},
+  {q:"Which socket type has pins on the motherboard instead of on the CPU?",o:["PGA","LGA","BGA","USB"],a:1,e:"LGA (Land Grid Array) puts the pins in the socket. Be careful not to bend them.",m:"LGA = pins on the board."},
+  {q:"Which firmware replaced legacy BIOS and supports GPT, Secure Boot and drives over 2 TB?",o:["UEFI","CMOS","POST","SATA"],a:0,e:"UEFI (Unified Extensible Firmware Interface) supports GPT, faster boot, and Secure Boot.",m:"UEFI = modern BIOS."},
+  {q:"What does POST stand for?",o:["Power-On Self-Test","Primary Operating System Task","Processor Overload Safety Timer","Peripheral Output Signal Table"],a:0,e:"POST checks CPU, RAM and basic hardware at startup. Beep codes or lights show failures.",m:"POST = Power-On Self-Test."},
+  {q:"What does a TPM chip help with?",o:["Cooling","Hardware-based encryption keys and security","Network speed","Audio quality"],a:1,e:"The Trusted Platform Module stores keys for features like BitLocker and secure startup.",m:"TPM = tiny security vault."},
+  {q:"Which feature lets a CPU run virtual machines efficiently, and must be enabled in UEFI?",o:["Intel VT-x or AMD-V","Overclocking","Secure erase","Dual channel"],a:0,e:"VT-x (Intel) and AMD-V (AMD) provide hardware virtualization support.",m:"VT-x and AMD-V = virtualization help."},
+  {q:"What does the CMOS battery maintain?",o:["Screen brightness","Date, time and BIOS settings","Wi-Fi password","USB power"],a:1,e:"A small coin cell, usually a CR2032, keeps settings when the PC is unplugged.",m:"Dead CMOS battery = wrong clock."},
+  {q:"Which CPU architecture is commonly used in phones and tablets?",o:["ARM","x86-64 only","Itanium","SPARC desktop"],a:0,e:"ARM chips are power efficient and dominate mobile. Desktops and laptops mostly use x86-64.",m:"ARM = mobile. x86-64 = desktop."}
+ ]
+})}catch(e){LOADERRS.push("c2: "+e)}
+</script>
+<script>
+try{addChapter({
+ id:"c3",num:"3.0",icon:"🧩",title:"Installing System Devices",
+ blurb:"Power supplies, storage, RAID, cooling, peripherals, and expansion cards.",
+ illusAlt:"RAID 0 stripes for speed, RAID 1 mirrors two disks, RAID 5 uses parity across three or more disks",
+ illus:'<svg viewBox="0 0 320 130" width="320" role="img" aria-label="RAID 0, 1 and 5 simplified"><g font-family="sans-serif" font-size="10" text-anchor="middle"><text x="55" y="14" font-weight="bold">RAID 0 stripe</text><rect x="25" y="22" width="26" height="60" rx="4" fill="#8fb8d4"/><rect x="59" y="22" width="26" height="60" rx="4" fill="#8fb8d4"/><text x="55" y="100">Speed, no safety</text><text x="160" y="14" font-weight="bold">RAID 1 mirror</text><rect x="130" y="22" width="26" height="60" rx="4" fill="#6aa58a"/><rect x="164" y="22" width="26" height="60" rx="4" fill="#6aa58a"/><text x="160" y="100">Copy on 2 disks</text><text x="268" y="14" font-weight="bold">RAID 5 parity</text><rect x="228" y="22" width="22" height="60" rx="4" fill="#f0c987"/><rect x="256" y="22" width="22" height="60" rx="4" fill="#f0c987"/><rect x="284" y="22" width="22" height="60" rx="4" fill="#e3b07a"/><text x="268" y="100">3+ disks, 1 can fail</text></g></svg>',
+ lesson:[
+  "The PSU converts AC wall power to DC. The rails are 3.3 volts, 5 volts, and 12 volts. Capacity is measured in watts.",
+  "HDDs spin at 5,400 or 7,200 RPM. SSDs have no moving parts. NVMe over PCIe is the fastest.",
+  "RAID zero stripes for speed with no safety. RAID one mirrors two drives. RAID five needs three or more drives and loses one drive of space to parity. RAID ten needs at least four drives.",
+  "RAID 5 usable space is n minus 1 drives. RAID 1 usable space is one drive.",
+  "SMART monitors drive health and predicts failure.",
+  "Cooling: fans, heatsinks, thermal paste, and liquid cooling.",
+  "Video ports: HDMI carries video and audio. DisplayPort has 20 pins and a latch. VGA is analog."
+ ],
+ questions:[
+  {q:"Which RAID level provides NO fault tolerance?",o:["RAID 0","RAID 1","RAID 5","RAID 10"],a:0,e:"RAID 0 stripes data across drives for speed. If one drive fails, all data is lost.",m:"RAID 0 = zero protection."},
+  {q:"Which RAID level mirrors data across two drives?",o:["RAID 0","RAID 1","RAID 5","RAID 6"],a:1,e:"Each write goes to both drives, so one can fail without data loss.",m:"RAID 1 = one copy twin."},
+  {q:"What is the minimum number of drives for RAID 5?",o:["2","3","4","5"],a:1,e:"RAID 5 stripes data with parity across at least 3 drives and survives one failure.",m:"RAID 5 = 3 drives minimum."},
+  {q:"What is the minimum number of drives for RAID 10?",o:["2","3","4","6"],a:2,e:"RAID 10 stripes across mirrored pairs, so it needs 4 drives. It survives one failure per mirrored pair.",m:"RAID 10 = at least 4 drives."},
+  {q:"RAID 5 has how much usable capacity with four 1 TB drives?",o:["1 TB","2 TB","3 TB","4 TB"],a:2,e:"RAID 5 uses one drive worth of space for parity: (n minus 1) x size = 3 TB.",m:"RAID 5 usable = (n - 1) drives."},
+  {q:"RAID 1 with two 2 TB drives gives how much usable space?",o:["1 TB","2 TB","4 TB","0 TB"],a:1,e:"A mirror stores identical copies, so usable space equals one drive: 2 TB.",m:"Mirror = half of total."},
+  {q:"What does RAID 10 combine?",o:["Mirroring and striping","Parity and encryption","Two SSDs only","Backup and cloud"],a:0,e:"RAID 10 stripes across mirrored pairs: fast and fault tolerant, but needs at least 4 drives.",m:"10 = 1 (mirror) + 0 (stripe)."},
+  {q:"What voltages does an ATX power supply provide?",o:["+3.3V, +5V, +12V","+1V, +2V, +3V","+110V, +220V","+24V only"],a:0,e:"PSUs output DC rails of 3.3 V, 5 V and 12 V. The 12 V rail powers the CPU, GPU and drive motors.",m:"3.3 / 5 / 12 volts."},
+  {q:"What does a PSU do?",o:["Stores data","Converts AC wall power to DC voltages for components","Cools the CPU","Connects to Wi-Fi"],a:1,e:"The power supply unit turns AC into the DC voltages parts need.",m:"PSU = power converter."},
+  {q:"Which unit measures a power supply's capacity?",o:["Watts","Hertz","Ohms","Bits"],a:0,e:"Wattage must cover all components. Add up your parts and leave headroom of about 20 percent.",m:"PSU size = watts."},
+  {q:"What is the main benefit of a modular power supply?",o:["Higher voltage","Only attach the cables you need, for better airflow","Silent operation only","Lower wattage"],a:1,e:"Detachable cables reduce clutter and help airflow.",m:"Modular = plug only what you need."},
+  {q:"What does NVMe stand for?",o:["Non-Volatile Memory Express","Network Virtual Memory Edition","Node Value Matrix Engine","New Video Memory Extension"],a:0,e:"NVMe is a protocol for flash storage over PCIe, much faster than SATA SSDs.",m:"NVMe = Non-Volatile Memory Express."},
+  {q:"Which storage type is typically FASTEST?",o:["HDD (7,200 RPM)","SATA III SSD","NVMe PCIe SSD","Optical drive"],a:2,e:"Rough order: NVMe (thousands of MB/s) > SATA SSD (about 550 MB/s) > HDD (about 150 MB/s) > optical.",m:"NVMe > SATA SSD > HDD."},
+  {q:"What does the RPM number on a hard drive describe?",o:["How fast the platters spin","Memory type","Cache size","Cable length"],a:0,e:"Common speeds are 5,400 and 7,200 RPM. Higher RPM usually means faster access, plus more heat and noise.",m:"RPM = platter spin speed."},
+  {q:"What does the S.M.A.R.T. feature on a drive do?",o:["Monitors drive health and predicts failure","Encrypts data","Defragments files","Boosts RAM"],a:0,e:"Self-Monitoring, Analysis and Reporting Technology tracks error counts and temperature.",m:"SMART = drive health watcher."},
+  {q:"Which drive type has no moving parts?",o:["HDD","SSD","Optical","Tape"],a:1,e:"Solid-state drives use flash memory, so they are faster, quieter, and shock resistant.",m:"SSD = silent, speedy, durable."},
+  {q:"A PC randomly shuts off under heavy load and the case is hot. What is the MOST likely cause?",o:["Overheating","Bad keyboard","Wrong wallpaper","Slow DNS"],a:0,e:"CPUs shut down to protect themselves when too hot. Check fans, dust, and thermal paste.",m:"Random shutdown + heat = cooling."},
+  {q:"Which connector carries video AND audio in one cable and is common on TVs?",o:["VGA","HDMI","Serial","PS/2"],a:1,e:"HDMI carries digital video and audio in one cable.",m:"HDMI = video + audio."},
+  {q:"Which video port has 20 pins and a locking latch, and can daisy-chain monitors?",o:["DisplayPort","VGA","Parallel","PS/2"],a:0,e:"DisplayPort has a 20-pin connector with a latch and supports daisy-chaining through MST.",m:"DisplayPort = 20 pins + latch."},
+  {q:"What is a good reason to use a UPS with a desktop?",o:["Protect against power loss and surges","Increase RAM","Lower temperature","Speed up Wi-Fi"],a:0,e:"An uninterruptible power supply gives time to save work and shut down safely.",m:"UPS = battery backup."}
+ ]
+})}catch(e){LOADERRS.push("c3: "+e)}
+</script>
+<script>
+try{addChapter({
+ id:"c4",num:"4.0",icon:"🛠️",title:"Troubleshooting PC Hardware",
+ blurb:"Symptoms, POST and beep codes, power, RAM, storage, display and cooling problems, and the tools that find them.",
+ illusAlt:"Flow chart: no power, check outlet and PSU. Power but no video, reseat RAM and GPU. Video but no boot, check drive and boot order.",
+ illus:'<svg viewBox="0 0 320 150" width="320" role="img" aria-label="Boot troubleshooting flow"><g font-family="sans-serif" font-size="10" text-anchor="middle"><rect x="6" y="10" width="92" height="46" rx="8" fill="#f0c987"/><text x="52" y="30" font-weight="bold">No power</text><text x="52" y="44">Outlet, PSU, switch</text><rect x="114" y="10" width="92" height="46" rx="8" fill="#9cc2a8"/><text x="160" y="30" font-weight="bold">Power, no video</text><text x="160" y="44">Reseat RAM, GPU</text><rect x="222" y="10" width="92" height="46" rx="8" fill="#8fb8d4"/><text x="268" y="30" font-weight="bold">Video, no boot</text><text x="268" y="44">Drive, boot order</text><path d="M98 33h16M206 33h16" stroke="#2f6f8f" stroke-width="2"/><rect x="60" y="86" width="200" height="46" rx="8" fill="#e3b07a"/><text x="160" y="106" font-weight="bold">Random reboots or shutdowns</text><text x="160" y="121">Heat, dust, failing PSU, bad RAM</text></g></svg>',
+ lesson:[
+  "POST is the Power-On Self-Test. Beeps, lights or codes tell you which part failed.",
+  "No power: check the outlet, the power cable, the PSU switch, and the front-panel connector.",
+  "Power but no display: reseat the RAM and graphics card, and check the monitor cable and input.",
+  "Random reboots or shutdowns usually mean heat, dust, a failing power supply, or bad RAM.",
+  "A clicking hard drive is failing. Back up now.",
+  "Blue screens and freezes point to RAM, drivers, storage errors, or overheating.",
+  "Tools: a PSU tester, a multimeter, a POST card, compressed air, and a loopback plug."
+ ],
+ questions:[
+  {q:"A PC powers on but shows nothing on screen, with no beeps. What should you check FIRST?",o:["Reinstall Windows","Reseat the RAM and verify the monitor cable and input","Replace the PSU","Update the BIOS"],a:1,e:"Start with simple, cheap checks: cable, input source, and RAM seating. Then move to bigger parts.",m:"No video? Cables, then RAM."},
+  {q:"What does a series of beeps during startup usually indicate?",o:["A POST hardware error","A virus","A slow network","Low printer toner"],a:0,e:"Beep codes come from the firmware during POST. Patterns differ by maker, so check the board manual.",m:"Beeps = POST is talking."},
+  {q:"A hard drive makes a repeating clicking sound. What is the BEST action?",o:["Ignore it","Back up data right away and replace the drive","Defragment it","Add more RAM"],a:1,e:"Clicking often means the read/write heads are failing. Save data first, then replace.",m:"Clicking drive = back up now."},
+  {q:"Which tool tests the output rails of a power supply?",o:["PSU tester or multimeter","Loopback plug","Cable crimper","Toner probe"],a:0,e:"A PSU tester checks the 3.3, 5 and 12 V rails. A multimeter gives exact voltage readings.",m:"PSU tester = rail check."},
+  {q:"What does a Blue Screen of Death (BSOD) typically point to?",o:["A serious system error from hardware or drivers","A broken monitor only","A Wi-Fi problem","Low disk space only"],a:0,e:"A stop error means Windows halted to protect itself. Think RAM, drivers, storage or overheating.",m:"BSOD = serious stop error."},
+  {q:"Intermittent shutdowns happen only when the CPU is busy. Most likely cause?",o:["Overheating","Wrong keyboard layout","A bad mouse","Printer driver"],a:0,e:"High load makes more heat. Check the heatsink, fan, dust, and thermal paste.",m:"Shutdown under load = heat."},
+  {q:"You see No boot device found. What should you check?",o:["Boot order and whether the drive is detected","Monitor resolution","Printer queue","DNS settings"],a:0,e:"The firmware cannot find an operating system. Check cables, boot order, and that the drive is detected.",m:"No boot device? Boot order + drive."},
+  {q:"Which tool would you use to clear dust from inside a PC?",o:["Compressed air or an ESD-safe vacuum","A household vacuum","A damp cloth","A hair dryer"],a:0,e:"Use compressed air in short bursts and hold the fan still. Avoid ordinary vacuums because they create static.",m:"Air, not water. ESD-safe only."},
+  {q:"A laptop battery looks swollen. What should you do?",o:["Stop using it and recycle it safely","Charge it overnight","Puncture to release pressure","Freeze it"],a:0,e:"A swollen lithium-ion battery is a fire risk. Power down, unplug, remove if safe, and dispose through proper recycling.",m:"Swollen battery = stop and recycle."},
+  {q:"Which symptom suggests failing RAM?",o:["Random crashes, freezes and memory errors","Slow printing","Wi-Fi dropping","Dim backlight only"],a:0,e:"Bad RAM causes crashes and BSODs. Test with a memory diagnostic and try one stick at a time.",m:"Random crashes? Test the RAM."},
+  {q:"What is the purpose of a POST card (diagnostic card)?",o:["Shows error codes during startup","Adds ports","Cools the CPU","Backs up data"],a:0,e:"The card plugs into a slot and shows two-digit codes that point to the failing stage.",m:"POST card = startup code reader."},
+  {q:"A system clock keeps resetting after being unplugged. Which part is likely bad?",o:["CMOS battery","GPU","Optical drive","Case fan"],a:0,e:"The CR2032 coin cell holds time and settings when power is off.",m:"Resetting clock = CMOS battery."},
+  {q:"The display shows vertical lines or artifacts. What is a likely cause?",o:["Failing graphics card, cable or display","Slow DNS","Low toner","Dead mouse"],a:0,e:"Swap the cable, test another monitor, and reseat the GPU to find which part is at fault.",m:"Artifacts = GPU, cable or panel."},
+  {q:"Which action follows establishing a plan of action in the troubleshooting method?",o:["Implement the solution","Document","Identify","Establish a new theory"],a:0,e:"Plan, then implement. After that: verify, prevent, and document.",m:"Plan, then do it."},
+  {q:"There is a burning smell from inside the PC. What should you do FIRST?",o:["Shut it down and unplug it","Keep working","Spray with water","Open all apps"],a:0,e:"Safety first. A burning smell can mean a failing PSU or shorted part.",m:"Smell smoke? Unplug first."},
+  {q:"You swap a suspect part with a known-good part to test it. What is this called?",o:["Known-good substitution","Defragmentation","Imaging","Overclocking"],a:0,e:"Swapping in a known-good part is a fast, reliable way to confirm a bad component.",m:"Swap with known-good."},
+  {q:"What does a loopback plug test?",o:["A port's ability to send and receive signals","CPU temperature","RAM size","Fan speed"],a:0,e:"It connects a port's transmit to its receive so you can test the port itself.",m:"Loopback = port self-test."},
+  {q:"A new drive does not appear in File Explorer, but the firmware sees it. What should you do?",o:["Initialize and format it in Disk Management","Replace the CPU","Reinstall RAM","Change the wallpaper"],a:0,e:"A new, blank drive needs a partition table and a file system before Windows shows it.",m:"Seen but not usable? Initialize and format."},
+  {q:"A laptop only works when plugged in. What is likely wrong?",o:["The battery may be dead or not charging","The RAM is fine","The screen is broken","The Wi-Fi is off"],a:0,e:"Check the battery health, the charger, and the DC jack. Swap with a known-good adapter.",m:"AC only? Test battery and charger."},
+  {q:"Disk activity sits at 100 percent on a slow HDD. What is a likely help?",o:["Check drive health, free space, and consider an SSD","Add a second monitor","Clean the keyboard","Change the mouse DPI"],a:0,e:"A slow or failing HDD drags everything down. An SSD upgrade is often the best fix.",m:"Slow disk? Health check, then SSD."}
+ ]
+})}catch(e){LOADERRS.push("c4: "+e)}
+</script>
+<script>
+try{addChapter({
+ id:"c5",num:"5.0",icon:"🌐",title:"Local Networking",
+ blurb:"Cables, connectors, switches, routers, Wi-Fi standards, ports, and the tools that test them.",
+ illusAlt:"Network sketch: a modem connects to a router, the router connects to a switch, and the switch connects to PCs and a printer, with Wi-Fi to a laptop",
+ illus:'<svg viewBox="0 0 320 150" width="320" role="img" aria-label="Small network layout"><g font-family="sans-serif" font-size="10" text-anchor="middle"><rect x="6" y="56" width="52" height="34" rx="6" fill="#e3b07a"/><text x="32" y="77">Modem</text><rect x="86" y="56" width="52" height="34" rx="6" fill="#2f6f8f"/><text x="112" y="77" fill="#fff">Router</text><rect x="166" y="56" width="52" height="34" rx="6" fill="#6aa58a"/><text x="192" y="77">Switch</text><rect x="250" y="8" width="60" height="30" rx="6" fill="#f0c987"/><text x="280" y="27">PC</text><rect x="250" y="56" width="60" height="30" rx="6" fill="#f0c987"/><text x="280" y="75">Printer</text><rect x="250" y="106" width="60" height="30" rx="6" fill="#8fb8d4"/><text x="280" y="125">Laptop</text><path d="M58 73h28M138 73h28M218 73l32-50M218 73h32" stroke="#26323a" stroke-width="2"/><path d="M138 80l112 40" stroke="#26323a" stroke-width="2" stroke-dasharray="5 4"/><text x="150" y="130">Wi-Fi (dashed)</text></g></svg>',
+ lesson:[
+  "A LAN is a local area network. A router connects networks. A switch connects devices inside one network.",
+  "Cat5e supports 1 Gbps. Cat6 supports 10 Gbps up to 55 meters. Twisted pair runs up to 100 meters.",
+  "RJ45 is the plug for Ethernet. RJ11 is the smaller phone plug.",
+  "T568B is the most common wiring standard. Both ends of a straight-through cable use the same standard.",
+  "Wi-Fi: 802.11n is Wi-Fi 4, 802.11ac is Wi-Fi 5, 802.11ax is Wi-Fi 6. 2.4 GHz goes farther. 5 GHz is faster.",
+  "Common ports: HTTP 80, HTTPS 443, SSH 22, FTP 21, SMTP 25, DNS 53, RDP 3389.",
+  "Tools: a cable tester, a crimper, a toner probe, and a punch-down tool."
+ ],
+ questions:[
+  {q:"Which device connects different networks together, such as your home network and the internet?",o:["Switch","Router","Hub","Patch panel"],a:1,e:"A router forwards traffic between networks. A switch connects devices inside one network.",m:"Router = between networks."},
+  {q:"Which device connects devices inside the same LAN and sends data only to the right port?",o:["Switch","Modem","Repeater","Antenna"],a:0,e:"A switch learns MAC addresses and forwards frames only where needed. A hub repeats to every port.",m:"Switch = smart LAN connector."},
+  {q:"What does LAN stand for?",o:["Large Area Network","Local Area Network","Linked Access Node","Limited Array Network"],a:1,e:"A LAN covers a small area such as a home, office or school.",m:"LAN = Local Area Network."},
+  {q:"What is the maximum length of a twisted-pair Ethernet cable segment?",o:["55 meters","100 meters","185 meters","500 meters"],a:1,e:"Copper Ethernet segments top out at 100 meters (328 feet). Use a switch or fiber for longer runs.",m:"Copper Ethernet = 100 m."},
+  {q:"Which cable category supports 1 Gbps and is the common minimum for new installs?",o:["Cat3","Cat5","Cat5e","Cat1"],a:2,e:"Cat5e supports 1 Gbps. Cat6 supports 10 Gbps up to 55 meters. Cat6a does 10 Gbps up to 100 meters.",m:"Cat5e = gigabit."},
+  {q:"Which connector is used on a standard Ethernet cable?",o:["RJ11","RJ45","BNC","DB9"],a:1,e:"RJ45 has 8 pins. RJ11 is the smaller 4 or 6 pin phone connector.",m:"RJ45 = Ethernet. RJ11 = phone."},
+  {q:"Which wiring standard is the most common for Ethernet cables?",o:["T568B","T100A","RS-232","USB-C"],a:0,e:"T568A and T568B are the two standards. A straight-through cable uses the same one on both ends. A crossover uses A on one end and B on the other.",m:"Straight-through = same on both ends."},
+  {q:"Which cable type resists electromagnetic interference best and carries data over long distances?",o:["Fiber optic","Coaxial","UTP","Phone cord"],a:0,e:"Fiber uses light, so it ignores electrical noise and runs for kilometers.",m:"Fiber = light, long, noise-proof."},
+  {q:"Which tool attaches an RJ45 connector to a cable?",o:["Crimper","Punch-down tool","Toner probe","Multimeter"],a:0,e:"A crimper presses the connector onto the wires. A punch-down tool terminates wires on a patch panel or keystone jack.",m:"Crimper = plug maker."},
+  {q:"Which tool helps find one cable in a bundle of many?",o:["Tone generator and probe","Cable tester","Loopback plug","Crimper"],a:0,e:"A toner sends a tone down the wire and the probe finds it at the other end.",m:"Toner and probe = trace a wire."},
+  {q:"Which Wi-Fi standard is marketed as Wi-Fi 6?",o:["802.11n","802.11ac","802.11ax","802.11g"],a:2,e:"802.11n = Wi-Fi 4, 802.11ac = Wi-Fi 5, 802.11ax = Wi-Fi 6.",m:"n = 4, ac = 5, ax = 6."},
+  {q:"Which Wi-Fi band travels farther but is usually slower and more crowded?",o:["2.4 GHz","5 GHz","60 GHz","900 GHz"],a:0,e:"Lower frequencies pass through walls better. 5 GHz is faster but shorter range.",m:"2.4 = far. 5 = fast."},
+  {q:"What does SSID mean?",o:["The Wi-Fi network name","The router password","A cable type","A security protocol"],a:0,e:"Service Set Identifier is the network name you see when you look for Wi-Fi.",m:"SSID = Wi-Fi name."},
+  {q:"Which Wi-Fi security protocol is the best choice today for a home network?",o:["WEP","WPA","WPA2 or WPA3","Open with no password"],a:2,e:"WEP is broken. WPA is outdated. Use WPA2 or WPA3 with a strong passphrase.",m:"WPA2 or WPA3."},
+  {q:"Which port does HTTPS use by default?",o:["80","443","25","3389"],a:1,e:"HTTPS uses 443. HTTP uses 80. SSH uses 22. SMTP uses 25. RDP uses 3389.",m:"HTTPS = 443."},
+  {q:"Which port does SSH use?",o:["21","22","23","53"],a:1,e:"SSH uses port 22 for encrypted remote login. Telnet uses 23 and is not secure.",m:"SSH = 22."},
+  {q:"Which port does DNS use?",o:["53","67","110","143"],a:0,e:"DNS uses port 53 to turn names into IP addresses.",m:"DNS = 53."},
+  {q:"Which port does Remote Desktop Protocol (RDP) use?",o:["22","80","3389","8080"],a:2,e:"RDP uses TCP port 3389 for Windows remote desktop.",m:"RDP = 3389."},
+  {q:"What does PoE (Power over Ethernet) do?",o:["Sends power and data over one Ethernet cable","Speeds up Wi-Fi","Encrypts the network","Splits cables"],a:0,e:"PoE powers devices like IP cameras and access points through the network cable.",m:"PoE = power through the data cable."},
+  {q:"A cable tester shows the wires are in the wrong order. What is the likely fault?",o:["Miswired cable ends","A dead switch","A bad monitor","A full hard drive"],a:0,e:"Retest after re-terminating the ends in the same standard on both sides.",m:"Wrong order = re-terminate."}
+ ]
+})}catch(e){LOADERRS.push("c5: "+e)}
+</script>
+<script>
+try{addChapter({
+ id:"c6",num:"6.0",icon:"📡",title:"Addressing and Internet Connections",
+ blurb:"IP addresses, DHCP, DNS, subnets, IPv6, and how homes and offices reach the internet.",
+ illusAlt:"An IPv4 address has four numbers. A private address such as 192.168.1.10 pairs with a subnet mask and a default gateway.",
+ illus:'<svg viewBox="0 0 320 130" width="320" role="img" aria-label="IP address, mask and gateway"><g font-family="sans-serif" font-size="11" text-anchor="middle"><rect x="10" y="12" width="300" height="34" rx="8" fill="#2f6f8f"/><text x="160" y="34" fill="#fff" font-size="14" font-weight="bold">192 . 168 . 1 . 10</text><text x="160" y="62">IPv4 address, four numbers from 0 to 255</text><rect x="10" y="74" width="140" height="34" rx="8" fill="#6aa58a"/><text x="80" y="96">Mask 255.255.255.0</text><rect x="170" y="74" width="140" height="34" rx="8" fill="#f0c987"/><text x="240" y="96">Gateway 192.168.1.1</text></g></svg>',
+ lesson:[
+  "An IPv4 address has four numbers from 0 to 255. IPv6 is longer and uses hexadecimal.",
+  "Private ranges: 10.x.x.x, 172.16 to 172.31, and 192.168.x.x. Addresses starting with 169.254 are APIPA, a sign DHCP failed.",
+  "DHCP gives out addresses automatically. DNS turns names into addresses. The default gateway is the router that leads out of the network.",
+  "A subnet mask such as 255.255.255.0 splits the network part from the host part.",
+  "NAT lets many private devices share one public address.",
+  "Commands: ipconfig, ping, tracert, nslookup, and ipconfig /release then /renew.",
+  "Internet types: cable, DSL, fiber, satellite, and cellular. Fiber is fastest and most reliable."
+ ],
+ questions:[
+  {q:"Which of these is a private IPv4 address?",o:["8.8.8.8","192.168.1.20","203.0.113.5","172.32.0.1"],a:1,e:"Private ranges are 10.0.0.0/8, 172.16.0.0 to 172.31.255.255, and 192.168.0.0/16. 172.32 is outside the range.",m:"10.x, 172.16-31.x, 192.168.x."},
+  {q:"A PC has the address 169.254.12.7. What does that most likely mean?",o:["It got a good address from DHCP","DHCP failed and Windows assigned an APIPA address","It is a public address","It is a static address"],a:1,e:"169.254.x.x is APIPA (automatic private IP addressing). It means no DHCP server answered.",m:"169.254 = DHCP failed."},
+  {q:"What does DHCP do?",o:["Translates names to addresses","Assigns IP addresses automatically","Encrypts traffic","Blocks websites"],a:1,e:"Dynamic Host Configuration Protocol hands out an address, mask, gateway and DNS server.",m:"DHCP = hands out addresses."},
+  {q:"What does DNS do?",o:["Assigns IP addresses","Translates names like example.com into IP addresses","Encrypts email","Filters spam"],a:1,e:"Domain Name System is the internet phone book.",m:"DNS = names to numbers."},
+  {q:"What is the default gateway?",o:["The router that leads off the local network","The DNS server","The switch","The modem password"],a:0,e:"Traffic for any address outside your subnet goes to the default gateway.",m:"Gateway = the exit door."},
+  {q:"What does a subnet mask of 255.255.255.0 tell you?",o:["The first three numbers are the network part","The address is public","DHCP is off","IPv6 is on"],a:0,e:"255.255.255.0 is also written /24. The last number is the host part.",m:"255.255.255.0 = /24."},
+  {q:"How many bits is an IPv4 address?",o:["16","32","64","128"],a:1,e:"IPv4 is 32 bits, written as four decimal numbers. IPv6 is 128 bits.",m:"IPv4 = 32 bits. IPv6 = 128."},
+  {q:"How many bits is an IPv6 address?",o:["32","64","96","128"],a:3,e:"IPv6 is 128 bits, written in hexadecimal groups separated by colons.",m:"IPv6 = 128 bits."},
+  {q:"What does NAT do?",o:["Lets many private devices share one public IP address","Encrypts Wi-Fi","Assigns names","Cools routers"],a:0,e:"Network Address Translation rewrites addresses at the router so private devices can reach the internet.",m:"NAT = share one public address."},
+  {q:"Which command shows a Windows PC's IP address, mask and gateway?",o:["ipconfig","ping","tracert","format"],a:0,e:"Use ipconfig, or ipconfig /all for more detail including MAC and DNS.",m:"ipconfig = my settings."},
+  {q:"Which command tests whether another device is reachable?",o:["ping","ipconfig","diskpart","chkdsk"],a:0,e:"Ping sends echo requests and shows replies and the time they took.",m:"ping = are you there?"},
+  {q:"Which command shows each router hop on the way to a destination in Windows?",o:["tracert","nslookup","netstat","arp"],a:0,e:"tracert lists every hop and its delay. On Linux and macOS the command is traceroute.",m:"tracert = trace the route."},
+  {q:"Which command checks what IP address a name resolves to?",o:["nslookup","ipconfig /all","ping -t","gpupdate"],a:0,e:"nslookup queries a DNS server for a name.",m:"nslookup = DNS question."},
+  {q:"Which commands make a Windows PC drop and then request a new DHCP address?",o:["ipconfig /release then /renew","ping then tracert","format then diskpart","netsh reset only"],a:0,e:"Release gives up the current lease. Renew asks for a new one.",m:"/release then /renew."},
+  {q:"Which internet connection type is usually the fastest and most reliable?",o:["Fiber","DSL","Satellite","Dial-up"],a:0,e:"Fiber uses light signals. Satellite has high delay. DSL slows down with distance.",m:"Fiber = top speed."},
+  {q:"Which internet type uses existing phone lines?",o:["DSL","Cable","Fiber","Cellular"],a:0,e:"Digital Subscriber Line uses phone wiring. Cable uses TV coaxial lines.",m:"DSL = phone line."},
+  {q:"What is the main drawback of satellite internet?",o:["High latency (delay)","No wireless","Needs a phone line","Cannot reach rural areas"],a:0,e:"Signals travel a long way to space and back, so delay is high even if speed is fine.",m:"Satellite = high delay."},
+  {q:"What is a MAC address?",o:["A hardware address burned into a network adapter","An email address","A website name","A software license"],a:0,e:"A MAC address has 48 bits, written as six pairs of hex digits, and works inside the local network.",m:"MAC = hardware address."},
+  {q:"A PC can reach local devices but not websites by name. Pinging 8.8.8.8 works. What is likely broken?",o:["DNS settings","The network cable","The keyboard","The power supply"],a:0,e:"If an IP works but names fail, the problem is name resolution, so check DNS.",m:"IP works, names fail = DNS."},
+  {q:"What is a static IP address?",o:["An address set by hand that does not change","An address from DHCP","A public-only address","An address that expires daily"],a:0,e:"Static addresses suit servers and printers. DHCP is easier for ordinary clients.",m:"Static = set by hand."}
+ ]
+})}catch(e){LOADERRS.push("c6: "+e)}
+</script>
+<script>
+try{addChapter({
+ id:"c7",num:"7.0",icon:"🗄️",title:"Supporting Network Services",
+ blurb:"Servers, DHCP and DNS, VPNs and proxies, email ports, internet appliances, IoT, and SOHO setup.",
+ illusAlt:"A small office: clients ask a DHCP server for an address, a DNS server for names, a file server for shares, and a print server for printers",
+ illus:'<svg viewBox="0 0 320 150" width="320" role="img" aria-label="Network services around a switch"><g font-family="sans-serif" font-size="10" text-anchor="middle"><rect x="120" y="55" width="80" height="34" rx="8" fill="#2f6f8f"/><text x="160" y="76" fill="#fff" font-weight="bold">Switch</text><rect x="8" y="8" width="84" height="34" rx="8" fill="#6aa58a"/><text x="50" y="29">DHCP server</text><rect x="118" y="8" width="84" height="34" rx="8" fill="#f0c987"/><text x="160" y="29">DNS server</text><rect x="228" y="8" width="84" height="34" rx="8" fill="#e3b07a"/><text x="270" y="29">File server</text><rect x="8" y="104" width="84" height="34" rx="8" fill="#8fb8d4"/><text x="50" y="125">Print server</text><rect x="118" y="104" width="84" height="34" rx="8" fill="#9cc2a8"/><text x="160" y="125">Mail server</text><rect x="228" y="104" width="84" height="34" rx="8" fill="#d9a066"/><text x="270" y="125">Web server</text><path d="M50 42L130 55M160 42V55M270 42L190 55M50 104L130 89M160 104V89M270 104L190 89" stroke="#26323a" stroke-width="2"/></g></svg>',
+ lesson:[
+  "A server gives a service to clients. File servers share files. Print servers share printers. Web servers host sites. Mail servers move email. DHCP and DNS servers give out addresses and names.",
+  "An authentication server checks who you are. AAA means authentication, authorization, and accounting. A syslog server collects logs.",
+  "A proxy server stands between users and the internet. It can filter and cache web pages. A VPN builds an encrypted tunnel across the internet.",
+  "Email ports: SMTP sends on 25. POP3 downloads on 110. IMAP syncs on 143. The secure versions are 587 or 465 for SMTP, 995 for POP3, and 993 for IMAP.",
+  "Other ports: FTP 21, SSH 22, Telnet 23, HTTP 80, HTTPS 443, SMB 445, RDP 3389. SSH is secure. Telnet is not.",
+  "Internet appliances: a firewall filters traffic. An IDS detects attacks. An IPS blocks them. UTM combines many security tools. A load balancer shares traffic across servers.",
+  "IoT devices are smart things like cameras, thermostats and speakers. SOHO means small office, home office. Change default passwords and update firmware."
+ ],
+ questions:[
+  {q:"Which server gives out IP addresses automatically to clients?",o:["DHCP server","DNS server","File server","Mail server"],a:0,e:"A DHCP server hands out an address, mask, gateway and DNS server so no one has to type them in.",m:"DHCP = hands out addresses."},
+  {q:"Which server turns a name like example.com into an IP address?",o:["DNS server","DHCP server","Print server","Syslog server"],a:0,e:"DNS is the internet phone book. Without it, you would have to type numbers instead of names.",m:"DNS = names to numbers."},
+  {q:"Which server shares documents and folders with users on the network?",o:["File server","Web server","Proxy server","Mail server"],a:0,e:"A file server stores shared folders. Users reach them with protocols such as SMB.",m:"File server = shared folders."},
+  {q:"Which server lets many users send jobs to the same printers over the network?",o:["Print server","DNS server","DHCP server","Web server"],a:0,e:"A print server holds the queue and the drivers, so users do not need to set up each printer by hand.",m:"Print server = shared queue."},
+  {q:"What does AAA stand for in security?",o:["Authentication, authorization, and accounting","Access, antivirus, and alerts","Address, adapter, and array","Admin, audit, and archive"],a:0,e:"Authentication proves who you are. Authorization decides what you can do. Accounting records what you did.",m:"AAA = who, what, and log."},
+  {q:"Which server collects log messages from many devices in one place?",o:["Syslog server","DHCP server","Proxy server","Mail server"],a:0,e:"A syslog server gathers logs from switches, routers and servers, so you can review them in one spot.",m:"Syslog = central logs."},
+  {q:"What does a proxy server do?",o:["Sits between users and the internet to filter or cache requests","Assigns IP addresses","Shares printers","Stores email only"],a:0,e:"A proxy can block sites, hide internal addresses and cache pages to save bandwidth.",m:"Proxy = middleman for web traffic."},
+  {q:"What does a VPN do?",o:["Creates an encrypted tunnel across an untrusted network","Speeds up Wi-Fi","Assigns names","Cools a server"],a:0,e:"A Virtual Private Network protects traffic between a remote user and a company network, even on public Wi-Fi.",m:"VPN = private tunnel."},
+  {q:"Which port does SMTP use by default to send email between servers?",o:["25","110","143","3389"],a:0,e:"SMTP uses 25. Email clients often send on 587 with encryption.",m:"SMTP = 25 (sends)."},
+  {q:"Which protocol and port download email to your device and usually remove it from the server?",o:["POP3, port 110","IMAP, port 143","SMTP, port 25","DNS, port 53"],a:0,e:"POP3 downloads mail to one device. IMAP keeps mail on the server so many devices stay in sync.",m:"POP3 = pull it down. IMAP = keep in sync."},
+  {q:"Which email protocol keeps messages on the server so your phone and laptop both see the same inbox?",o:["IMAP","POP3","SMTP","FTP"],a:0,e:"IMAP uses port 143, or 993 when encrypted. It syncs folders and read status across devices.",m:"IMAP = sync everywhere."},
+  {q:"Which port does IMAP use when it is secured with SSL or TLS?",o:["993","995","443","587"],a:0,e:"Secure IMAP uses 993. Secure POP3 uses 995. Secure SMTP submission commonly uses 587 or 465.",m:"IMAPS 993. POP3S 995."},
+  {q:"Which remote login protocol is encrypted, and which is sent in clear text?",o:["SSH is encrypted. Telnet is clear text.","Telnet is encrypted. SSH is clear text.","Both are encrypted","Both are clear text"],a:0,e:"SSH uses port 22 and protects the session. Telnet uses port 23 and sends everything, including passwords, in the open.",m:"SSH 22 secure. Telnet 23 unsafe."},
+  {q:"Which port does SMB use for Windows file sharing?",o:["445","21","80","25"],a:0,e:"SMB (Server Message Block) uses TCP 445 for Windows file and printer sharing.",m:"SMB = 445."},
+  {q:"What is the difference between an IDS and an IPS?",o:["An IDS detects and alerts. An IPS detects and blocks.","An IDS blocks. An IPS only logs.","They are the same","An IDS assigns addresses"],a:0,e:"Intrusion Detection System watches and warns. Intrusion Prevention System sits in the path and can stop the attack.",m:"IDS = alarm. IPS = bouncer."},
+  {q:"Which device combines firewall, antivirus, content filtering and more in one box?",o:["UTM appliance","Patch panel","Repeater","Hub"],a:0,e:"Unified Threat Management combines several security tools in one appliance, popular for small and mid-size offices.",m:"UTM = all-in-one security."},
+  {q:"What does a load balancer do?",o:["Spreads traffic across several servers","Assigns IP addresses","Cools the data center","Encrypts disks"],a:0,e:"A load balancer keeps one server from being overloaded and keeps the service up if one server fails.",m:"Load balancer = share the work."},
+  {q:"Which of these is an example of an IoT device?",o:["A smart thermostat","A desktop tower","A patch cable","A UPS only"],a:0,e:"Internet of Things devices are everyday objects with network connections, like cameras, speakers, locks and thermostats.",m:"IoT = smart everyday things."},
+  {q:"What is the BEST first step to secure a new IoT camera or home router?",o:["Change the default password and update the firmware","Leave the defaults so support can help","Turn off the firewall","Share the password with neighbors"],a:0,e:"Default passwords are public. Strong passwords and updated firmware close the easiest doors.",m:"Change defaults. Update firmware."},
+  {q:"What does SOHO stand for?",o:["Small Office, Home Office","Secure Online Hosting Operation","Server Optimized Hardware Option","System Output Host Order"],a:0,e:"SOHO networks usually have one router with built-in switch, Wi-Fi and firewall, plus DHCP turned on.",m:"SOHO = small office, home office."}
+ ]
+})}catch(e){LOADERRS.push("c7: "+e)}
+</script>
+<script>
+try{addChapter({
+ id:"c8",num:"8.0",icon:"☁️",title:"Virtualization and Cloud Concepts",
+ blurb:"Hypervisors, virtual machines, snapshots, and the cloud service and deployment models.",
+ illusAlt:"Type 1 hypervisor runs directly on hardware with virtual machines on top. Type 2 hypervisor runs on a host operating system.",
+ illus:'<svg viewBox="0 0 320 160" width="320" role="img" aria-label="Type 1 and Type 2 hypervisors"><g font-family="sans-serif" font-size="10" text-anchor="middle"><text x="80" y="12" font-weight="bold">Type 1 (bare metal)</text><rect x="10" y="20" width="62" height="26" rx="5" fill="#8fb8d4"/><text x="41" y="37">VM 1</text><rect x="88" y="20" width="62" height="26" rx="5" fill="#8fb8d4"/><text x="119" y="37">VM 2</text><rect x="10" y="52" width="140" height="26" rx="5" fill="#2f6f8f"/><text x="80" y="69" fill="#fff">Hypervisor</text><rect x="10" y="84" width="140" height="26" rx="5" fill="#d9a066"/><text x="80" y="101">Hardware</text><text x="240" y="12" font-weight="bold">Type 2 (hosted)</text><rect x="170" y="20" width="62" height="26" rx="5" fill="#8fb8d4"/><text x="201" y="37">VM 1</text><rect x="248" y="20" width="62" height="26" rx="5" fill="#8fb8d4"/><text x="279" y="37">VM 2</text><rect x="170" y="52" width="140" height="26" rx="5" fill="#2f6f8f"/><text x="240" y="69" fill="#fff">Hypervisor app</text><rect x="170" y="84" width="140" height="26" rx="5" fill="#6aa58a"/><text x="240" y="101">Host OS</text><rect x="170" y="116" width="140" height="26" rx="5" fill="#d9a066"/><text x="240" y="133">Hardware</text><text x="80" y="140">ESXi, Hyper-V</text><text x="80" y="153">(runs on hardware)</text></g></svg>',
+ lesson:[
+  "Virtualization creates a virtual version of a computer. One physical host can run many virtual machines, or VMs. Each VM is a guest.",
+  "A hypervisor creates and manages VMs. A Type 1 hypervisor runs directly on the hardware, so it is called bare metal. VMware ESXi is an example.",
+  "A Type 2 hypervisor runs as an app on a host operating system. VirtualBox and VMware Workstation are examples.",
+  "To run VMs well, turn on hardware virtualization, Intel VT-x or AMD-V, in the BIOS or UEFI. Give each VM enough RAM, CPU cores and disk.",
+  "A snapshot saves the state of a VM so you can roll back. It is not a long-term backup. A clone makes a copy of a VM.",
+  "Benefits: lower hardware and energy costs, easier patching and testing, and safe sandboxes for trying software.",
+  "Cloud service models: IaaS gives infrastructure. PaaS gives a platform for building apps. SaaS gives finished software, like Gmail. Deployment models: public, private, hybrid, and community.",
+  "Cloud traits: on-demand self-service, rapid elasticity, measured service, and shared resource pools. Pay only for what you use."
+ ],
+ questions:[
+  {q:"What is a virtual machine (VM)?",o:["A software-based computer that runs on a physical host","A type of RAM","A network cable","A power supply"],a:0,e:"A VM behaves like a real computer with its own OS and apps, but it runs on shared hardware through a hypervisor.",m:"VM = a computer made of software."},
+  {q:"What does a hypervisor do?",o:["Creates and manages virtual machines","Cools the CPU","Assigns IP addresses","Encrypts email"],a:0,e:"The hypervisor shares the host's CPU, memory and storage among guest VMs.",m:"Hypervisor = VM manager."},
+  {q:"Which hypervisor type runs directly on the hardware, with no host operating system?",o:["Type 1 (bare metal)","Type 2 (hosted)","Type 3","A browser plug-in"],a:0,e:"Type 1 controls the hardware directly. It is common in data centers, for example VMware ESXi.",m:"Type 1 = bare metal."},
+  {q:"Which hypervisor type runs like an application on top of a host operating system?",o:["Type 2 (hosted)","Type 1 (bare metal)","Firmware","A BIOS setting"],a:0,e:"Type 2 runs inside Windows, macOS or Linux, like any other app. VirtualBox is a common example.",m:"Type 2 = runs on an OS."},
+  {q:"Which of these is a Type 2 hypervisor?",o:["Oracle VirtualBox","VMware ESXi","A RAID controller","A PXE server"],a:0,e:"VirtualBox and VMware Workstation install on a host OS. ESXi installs straight on the server hardware.",m:"VirtualBox = Type 2."},
+  {q:"Which of these is a Type 1 hypervisor?",o:["VMware ESXi","Oracle VirtualBox","Microsoft Word","Google Chrome"],a:0,e:"ESXi is a bare-metal hypervisor installed directly on a server.",m:"ESXi = Type 1."},
+  {q:"What does a Type 2 hypervisor call the computer that runs it?",o:["The host","The guest","The client only","The gateway"],a:0,e:"The physical computer is the host. The virtual machines running on it are the guests.",m:"Host = real box. Guest = VM."},
+  {q:"Which CPU feature must be turned on in UEFI or BIOS so a hypervisor runs well?",o:["Intel VT-x or AMD-V","Secure Boot only","Dual channel","Overclocking"],a:0,e:"Hardware-assisted virtualization lets the CPU run VMs efficiently. It is often off by default.",m:"Enable VT-x / AMD-V."},
+  {q:"A VM will not start and says hardware virtualization is not available. What should you check FIRST?",o:["Whether VT-x or AMD-V is enabled in UEFI or BIOS","The printer queue","The monitor cable","The Wi-Fi password"],a:0,e:"This message usually means virtualization is turned off in firmware, or the CPU does not support it.",m:"No VM start? Check virtualization in firmware."},
+  {q:"What does a snapshot do?",o:["Saves a VM's state so you can return to it later","Permanently deletes a VM","Adds RAM to the host","Encrypts the host drive"],a:0,e:"Snapshots are great before updates or risky changes. They are not a replacement for real backups.",m:"Snapshot = save point."},
+  {q:"What is a clone of a VM?",o:["A copy of a virtual machine","A faster CPU","A type of cable","A backup battery"],a:0,e:"Cloning saves time when you need many identical VMs, such as for classrooms or test labs.",m:"Clone = copy of a VM."},
+  {q:"Which is a main benefit of virtualization for a business?",o:["Fewer physical servers, lowering hardware and energy costs","More cables","Slower testing","Less security"],a:0,e:"One physical server can host many VMs, so a company buys, powers and cools less equipment.",m:"Consolidate servers, save money."},
+  {q:"Why do technicians use VMs for testing risky software or updates?",o:["The host stays safe, and you can roll back","VMs never fail","VMs use no resources","VMs are always faster"],a:0,e:"A sandbox keeps problems inside the VM. If something breaks, you revert to a snapshot or delete the VM.",m:"VM = safe sandbox."},
+  {q:"A VM runs slowly. The host is short on memory. What is the BEST fix?",o:["Add RAM to the host or give the VM less RAM","Add a second monitor","Change the wallpaper","Replace the keyboard"],a:0,e:"VMs share the host's resources. Too many VMs, or too little RAM, makes everything slow.",m:"Slow VMs? Check host resources."},
+  {q:"In the cloud, which service model gives you virtual servers, storage and networks that you manage yourself?",o:["IaaS (Infrastructure as a Service)","SaaS","PaaS","DaaS only"],a:0,e:"IaaS gives the building blocks. You install and manage the OS and apps. Examples: AWS EC2, Azure Virtual Machines.",m:"IaaS = infrastructure."},
+  {q:"Which service model gives you a ready platform to build and run apps without managing servers?",o:["PaaS (Platform as a Service)","IaaS","SaaS","On-premises"],a:0,e:"PaaS hides the servers and operating systems. Developers focus on their code.",m:"PaaS = a platform to build on."},
+  {q:"Which service model delivers finished software over the internet, such as web email?",o:["SaaS (Software as a Service)","IaaS","PaaS","FaaS"],a:0,e:"SaaS users just sign in. The provider runs everything. Examples: Gmail, Microsoft 365.",m:"SaaS = software, ready to use."},
+  {q:"Which cloud deployment model is owned and used by one organization?",o:["Private cloud","Public cloud","Community cloud","Open cloud"],a:0,e:"A private cloud serves one organization. It gives more control but costs more to run.",m:"Private = just us."},
+  {q:"Which deployment model mixes a private cloud with a public cloud?",o:["Hybrid cloud","Community cloud","Local cloud","Single cloud"],a:0,e:"Hybrid lets a company keep sensitive data on its own systems and use the public cloud for extra capacity.",m:"Hybrid = private + public."},
+  {q:"What does rapid elasticity mean in the cloud?",o:["Resources can grow or shrink quickly with demand","Cables stretch","Servers cannot change","Prices never change"],a:0,e:"Elasticity lets you add resources during busy times and release them later. You pay only for what you use.",m:"Elastic = scale up and down."}
+ ]
+})}catch(e){LOADERRS.push("c8: "+e)}
+</script>
+<script>
+try{addChapter({
+ id:"c9",num:"9.0",icon:"📱",title:"Mobile Devices",
+ blurb:"Laptops, phones and tablets: displays, batteries, connections, accessories, and common fixes.",
+ illusAlt:"A laptop and a phone with labels for display, battery, Wi-Fi, Bluetooth, NFC, and USB-C",
+ illus:'<svg viewBox="0 0 320 150" width="320" role="img" aria-label="Mobile device parts and connections"><g font-family="sans-serif" font-size="10" text-anchor="middle"><rect x="10" y="20" width="150" height="90" rx="8" fill="#8fb8d4" stroke="#2f6f8f" stroke-width="2"/><text x="85" y="62" font-weight="bold">Display</text><text x="85" y="76">LCD, IPS, OLED</text><rect x="2" y="114" width="166" height="14" rx="5" fill="#2f6f8f"/><text x="85" y="144">Laptop base: keyboard, battery</text><rect x="196" y="10" width="62" height="110" rx="10" fill="#f0c987" stroke="#2f6f8f" stroke-width="2"/><text x="227" y="62" font-weight="bold">Phone</text><text x="227" y="76">touch + battery</text><g><rect x="270" y="20" width="44" height="16" rx="8" fill="#6aa58a"/><text x="292" y="32">Wi-Fi</text><rect x="270" y="42" width="44" height="16" rx="8" fill="#6aa58a"/><text x="292" y="54">Bluetooth</text><rect x="270" y="64" width="44" height="16" rx="8" fill="#6aa58a"/><text x="292" y="76">NFC</text><rect x="270" y="86" width="44" height="16" rx="8" fill="#6aa58a"/><text x="292" y="98">USB-C</text><rect x="270" y="108" width="44" height="16" rx="8" fill="#6aa58a"/><text x="292" y="120">Cellular</text></g></g></svg>',
+ lesson:[
+  "Laptop displays: LCD with LED backlight is common. IPS gives wide viewing angles and good color. OLED makes its own light, so blacks are truly black.",
+  "Lithium-ion and lithium-polymer batteries power mobile devices. A swollen battery is dangerous. Stop using it and recycle it safely.",
+  "Laptop memory is SODIMM. Many thin laptops have soldered RAM. Storage is often an M.2 SSD. Check the service manual before opening a laptop.",
+  "Wireless: Wi-Fi for networks. Bluetooth for short range, about 10 meters, to pair headsets and keyboards. NFC for taps a few centimeters away, used for mobile payments.",
+  "Cellular: 4G LTE and 5G give mobile data. A mobile hotspot, or tethering, shares the phone's data connection. Airplane mode turns off all radios.",
+  "Mobile device management, or MDM, lets a company enforce passcodes, push apps and remotely lock or wipe a lost device.",
+  "Common fixes: restart, check for updates, charge with a known-good cable, clear storage space, and reset network settings. A factory reset is the last step, so back up first.",
+  "Ports and accessories: USB-C carries data, video and power. Lightning is Apple's older port. Docking stations add ports. Stylus pens work with many tablets."
+ ],
+ questions:[
+  {q:"Which laptop display type makes its own light for each pixel, giving true black?",o:["OLED","TN LCD","CRT","Plasma"],a:0,e:"OLED pixels light up on their own, so black pixels are fully off. LCDs use a backlight that shines through all pixels.",m:"OLED = each pixel glows."},
+  {q:"Which LCD panel type is known for wide viewing angles and good color accuracy?",o:["IPS","TN","VGA","CRT"],a:0,e:"IPS (in-plane switching) looks good from the side. TN is fast and cheap but colors shift off-angle.",m:"IPS = wide angle, good color."},
+  {q:"What type of memory module do most laptops use when the RAM is upgradable?",o:["SODIMM","Full-size DIMM","ECC server DIMM only","SIMM"],a:0,e:"SODIMMs are the small-outline modules used in laptops and small PCs.",m:"Laptop RAM = SODIMM."},
+  {q:"Which battery types power most modern phones and laptops?",o:["Lithium-ion or lithium-polymer","Alkaline AA","Lead-acid","Nickel only"],a:0,e:"Lithium batteries are light and hold a lot of energy. They must be handled and recycled with care.",m:"Mobile power = lithium."},
+  {q:"A phone battery is bulging and the case is lifting. What should you do?",o:["Stop using it and recycle it safely","Charge it overnight","Press it flat","Put it in a hot car to dry it"],a:0,e:"A swollen lithium battery can catch fire. Power it off, keep it away from heat, and take it to an approved recycler.",m:"Swollen battery = stop and recycle."},
+  {q:"Which short-range wireless technology pairs a headset or keyboard, usually within about 10 meters?",o:["Bluetooth","NFC","Cellular","Ethernet"],a:0,e:"Bluetooth connects nearby accessories. Pairing links two devices so they trust each other.",m:"Bluetooth = nearby accessories."},
+  {q:"Which technology lets you pay by tapping your phone a few centimeters from a reader?",o:["NFC","Bluetooth","Wi-Fi Direct","GPS"],a:0,e:"Near Field Communication works at very short range, usually 4 cm or less, which helps keep payments private.",m:"NFC = tap to pay."},
+  {q:"What is tethering or a mobile hotspot?",o:["Sharing a phone's cellular data with other devices","Charging a phone faster","Backing up photos","Changing the ringtone"],a:0,e:"A hotspot turns the phone into a small router, sharing its mobile data over Wi-Fi, Bluetooth or USB.",m:"Tether = share my data."},
+  {q:"What does Airplane mode do?",o:["Turns off all wireless radios","Locks the screen only","Deletes apps","Speeds up the CPU"],a:0,e:"It disables cellular, Wi-Fi and Bluetooth. You can usually turn Wi-Fi or Bluetooth back on afterward.",m:"Airplane = radios off."},
+  {q:"Which two cellular standards are 4G LTE and the newer, faster generation?",o:["LTE and 5G","3G and 2G","Wi-Fi 4 and Wi-Fi 5","GPS and NFC"],a:0,e:"4G LTE is widely used. 5G adds higher speeds and lower delay.",m:"LTE then 5G."},
+  {q:"What does MDM (mobile device management) let a company do?",o:["Enforce passcodes and remotely lock or wipe devices","Overclock phones","Change the screen color","Replace batteries"],a:0,e:"MDM is used for policy, app deployment and protecting company data if a device is lost.",m:"MDM = control company phones."},
+  {q:"A phone is lost and holds company email. What is the BEST action?",o:["Use MDM or a find-my-device tool to lock or wipe it remotely","Wait a week","Buy a new case","Turn off the router"],a:0,e:"A remote wipe protects data. Strong passcodes and encryption add another layer.",m:"Lost phone? Lock and wipe."},
+  {q:"Which connector can carry data, video and power through one reversible port?",o:["USB-C","VGA","Parallel","PS/2"],a:0,e:"USB-C is reversible and supports charging, data and, with some standards, video output.",m:"USB-C = one port, many jobs."},
+  {q:"Which accessory adds extra ports and charging to a laptop through one connection?",o:["A docking station","A screen protector","A stylus","A car mount"],a:0,e:"A dock gives monitors, Ethernet, USB ports and power through one cable.",m:"Dock = ports on demand."},
+  {q:"A tablet touchscreen does not respond. What is a good FIRST step?",o:["Restart it and clean the screen, then remove cases or screen protectors","Replace the motherboard","Reinstall the OS","Buy a new battery"],a:0,e:"Start with simple fixes: dry hands, a clean screen, a restart, and removing accessories that might interfere.",m:"Touch problem? Clean, restart, simple first."},
+  {q:"A laptop battery drains very quickly. What should you check?",o:["Battery health and apps or settings that use lots of power","The printer toner","The DNS server","The keyboard layout"],a:0,e:"Lower the brightness, close heavy apps, and check battery health. An old battery may need replacing.",m:"Fast drain? Settings, apps, then battery."},
+  {q:"A laptop screen is very dim, but an external monitor looks fine. What is a likely cause?",o:["A failed backlight or inverter","A bad RAM stick","A weak Wi-Fi signal","A full hard drive"],a:0,e:"If the image is faintly visible with a flashlight, the backlight or its power part has failed. The graphics output is working.",m:"Dim screen, good external = backlight."},
+  {q:"Before a factory reset, what should you do?",o:["Back up the data","Remove the screen","Unplug the router","Format the SIM"],a:0,e:"A reset erases user data. Back up first, then reset as a last step after simpler fixes.",m:"Back up before you reset."},
+  {q:"A phone's apps keep crashing and storage is almost full. What is a likely fix?",o:["Free up storage and update the apps and OS","Add a second SIM","Replace the screen","Change the Wi-Fi band"],a:0,e:"Low storage and old software cause crashes. Delete unused files and install updates.",m:"Crashes + full storage = free space and update."},
+  {q:"What is GPS used for on a mobile device?",o:["Finding the device's location using satellites","Sharing the internet","Charging the battery","Encrypting email"],a:0,e:"The Global Positioning System lets maps, ride apps and find-my-device tools locate a phone.",m:"GPS = where am I?"}
+ ]
+})}catch(e){LOADERRS.push("c9: "+e)}
+</script>
+<script>
+try{addChapter({
+ id:"c10",num:"10.0",icon:"🖨️",title:"Print Devices",
+ blurb:"Laser, inkjet, thermal and impact printers, how they print, how to connect them, and how to fix them.",
+ illusAlt:"The seven laser printer steps in order: processing, charging, exposing, developing, transferring, fusing, cleaning",
+ illus:'<svg viewBox="0 0 320 150" width="320" role="img" aria-label="Seven laser printer steps"><g font-family="sans-serif" font-size="10" text-anchor="middle"><rect x="6" y="10" width="68" height="34" rx="6" fill="#6aa58a"/><text x="40" y="31">1 Process</text><rect x="80" y="10" width="68" height="34" rx="6" fill="#9cc2a8"/><text x="114" y="31">2 Charge</text><rect x="154" y="10" width="68" height="34" rx="6" fill="#f0c987"/><text x="188" y="31">3 Expose</text><rect x="228" y="10" width="86" height="34" rx="6" fill="#e3b07a"/><text x="271" y="31">4 Develop</text><rect x="6" y="60" width="86" height="34" rx="6" fill="#8fb8d4"/><text x="49" y="81">5 Transfer</text><rect x="100" y="60" width="86" height="34" rx="6" fill="#d9a066"/><text x="143" y="81">6 Fuse (heat)</text><rect x="194" y="60" width="86" height="34" rx="6" fill="#2f6f8f"/><text x="237" y="81" fill="#fff">7 Clean</text><text x="160" y="124">Remember: Please Come Everyone, Don't Talk For Class</text><text x="160" y="140">Process, Charge, Expose, Develop, Transfer, Fuse, Clean</text></g></svg>',
+ lesson:[
+  "Laser printers use a laser, a drum and toner, and print fast and sharp. Inkjet printers spray tiny drops of liquid ink and are good for color photos. Thermal printers use heat on special paper, like store receipts. Impact printers hit a ribbon, like dot matrix, and can print on multi-part forms.",
+  "Laser printing steps in order: processing, charging, exposing, developing, transferring, fusing, cleaning. The fuser uses heat and pressure to melt toner onto the paper.",
+  "3D printers build objects layer by layer from filament or resin.",
+  "Connections: USB for one computer, Ethernet or Wi-Fi for network printing. A print server can share a printer. Install the right driver for each printer and operating system.",
+  "Common paper jam causes: wrong paper type, damp paper, dirty or worn rollers, and overfilled trays. Power off and remove paper gently in the direction of travel.",
+  "Streaks, lines or faded print: low toner, dirty drum or clogged print head. Ghost images or smearing toner: a worn fuser. Blank pages: no toner or a feed problem.",
+  "Maintenance kits replace worn parts such as the pickup rollers and fuser. Always follow the manufacturer's directions and unplug the printer first.",
+  "Toner is a fine powder. Do not use a normal vacuum, and dispose of cartridges through recycling programs. Fuser parts are very hot."
+ ],
+ questions:[
+  {q:"What are the seven steps of laser printing in order?",o:["Processing, charging, exposing, developing, transferring, fusing, cleaning","Charging, cleaning, fusing, exposing, processing, developing, transferring","Developing, fusing, charging, processing, exposing, cleaning, transferring","Cleaning, processing, charging, fusing, exposing, transferring, developing"],a:0,e:"Order: process the image, charge the drum, expose it with the laser, develop with toner, transfer to paper, fuse with heat, and clean the drum.",m:"Please Come Everyone, Don't Talk For Class."},
+  {q:"Which part of a laser printer uses heat and pressure to bond toner to the paper?",o:["Fuser assembly","Drum","Toner cartridge only","Pickup roller"],a:0,e:"The fuser melts the toner into the paper. It gets very hot, so let it cool before touching it.",m:"Fuser = heat and press."},
+  {q:"Which laser step uses the laser to draw the image on the drum?",o:["Exposing","Charging","Fusing","Cleaning"],a:0,e:"The laser beam removes the charge where the image will be, creating a pattern that toner will stick to.",m:"Exposing = laser draws."},
+  {q:"Printed pages have toner that smears or rubs off. Which part is the likely cause?",o:["Fuser","Network cable","Power cord","Paper tray label"],a:0,e:"If toner is not fused to the paper, the fuser may be worn or not heating correctly.",m:"Smears off = fuser."},
+  {q:"A laser printer produces a repeating mark or ghost image down the page. What should you suspect?",o:["A dirty or damaged drum or roller","A weak Wi-Fi signal","A bad DNS server","A full hard drive on the PC"],a:0,e:"Marks that repeat at regular spacing point to a drum or roller with a flaw or buildup.",m:"Repeating mark = drum or roller."},
+  {q:"Which printer type sprays tiny drops of liquid ink onto paper?",o:["Inkjet","Laser","Thermal","Impact"],a:0,e:"Inkjet printers are popular for color and photos, and the print head can clog if not used.",m:"Inkjet = spray ink."},
+  {q:"Which printer type uses heat on special paper, like most receipt printers?",o:["Thermal","Laser","Inkjet","Dot matrix"],a:0,e:"Thermal printers use heat and need no ink or toner. Their paper darkens where it is heated.",m:"Thermal = heat on paper."},
+  {q:"Which printer type can print on multi-part carbon forms?",o:["Impact (dot matrix)","Inkjet","Thermal","Laser only"],a:0,e:"Impact printers strike a ribbon with pins, so the force marks every copy of a multi-part form.",m:"Impact = copies through force."},
+  {q:"Which technology builds objects layer by layer from plastic filament or resin?",o:["3D printing","Thermal printing","Laser printing","Dot matrix printing"],a:0,e:"3D printers add material in layers. Filament printers melt plastic. Resin printers cure liquid with light.",m:"3D = build in layers."},
+  {q:"Inkjet printouts have white lines or missing colors. What is the BEST first action?",o:["Run the print head cleaning or alignment routine","Replace the motherboard","Reinstall Windows","Change the Wi-Fi band"],a:0,e:"Clogged nozzles are common. Use the printer's cleaning utility, then check ink levels and run a test page.",m:"White lines = clean the print head."},
+  {q:"Which connection type shares a printer with many users over a network?",o:["Ethernet or Wi-Fi","Only parallel","Only a single USB cable to one PC","Bluetooth only"],a:0,e:"Network printers connect with Ethernet or Wi-Fi. Users find them by IP address or through a print server.",m:"Network printing = Ethernet or Wi-Fi."},
+  {q:"What is the purpose of a print server?",o:["Manage print jobs and share printers for many users","Heat the toner","Clean the drum","Scan documents only"],a:0,e:"A print server holds the queue and drivers, and can add rules like who may print.",m:"Print server = shared manager."},
+  {q:"A user can print to a network printer from one PC, but another PC says it cannot find it. What should you check?",o:["The printer's IP address and that the right driver and port are set up","The monitor brightness","The CPU fan","The mouse battery"],a:0,e:"Check the IP, whether the printer is online, and the port and driver on the PC that fails.",m:"Can't find it? IP, port, driver."},
+  {q:"Print jobs are stuck in the queue and nothing prints. What is a common fix?",o:["Clear the print queue and restart the Print Spooler service","Replace the PSU","Format the drive","Reset the BIOS"],a:0,e:"A stuck job can block all others. Cancel the jobs, restart the spooler, and print a test page.",m:"Stuck queue? Clear, restart spooler."},
+  {q:"A printer keeps jamming. Which is a likely cause?",o:["Wrong, damp or wrinkled paper, or worn rollers","A bad keyboard","A full email inbox","An old mouse"],a:0,e:"Use the right paper, store it dry, and clean or replace the pickup rollers. Do not overfill the tray.",m:"Jams = paper or rollers."},
+  {q:"How should you remove jammed paper?",o:["Power off and pull it gently in the direction of the paper path","Yank it out fast","Use a metal tool on the drum","Leave the power on and pull hard"],a:0,e:"Gentle removal keeps small pieces from tearing off and avoids damage. Turn the printer off first.",m:"Off first. Pull gently, with the path."},
+  {q:"What should you do before performing maintenance inside a printer?",o:["Turn it off and unplug it, and let hot parts cool","Keep it on so you can test","Remove the network cable only","Spray it with water"],a:0,e:"Printers have high voltage and hot fusers. Unplugging and waiting prevents burns and shocks.",m:"Unplug, cool, then service."},
+  {q:"What is a maintenance kit for a laser printer?",o:["A set of replacement parts such as rollers and a fuser","A box of extra paper","A network cable","A spare keyboard"],a:0,e:"Kits are sold by page count and replace wear parts so the printer keeps working well.",m:"Maintenance kit = wear parts."},
+  {q:"Why should you NOT use an ordinary household vacuum to clean toner?",o:["Toner is a fine powder that can pass through filters and can ignite or make a mess","It makes the paper wet","It increases the toner","It speeds up the fuser"],a:0,e:"Use a vacuum made for toner with a proper filter, or follow the manufacturer's directions.",m:"Toner needs a toner vacuum."},
+  {q:"How should you dispose of used toner cartridges?",o:["Recycle them through the manufacturer or an approved program","Burn them","Put them in regular trash only","Pour out the toner"],a:0,e:"Cartridges contain materials that need proper recycling. Many makers offer free return programs.",m:"Recycle cartridges."}
+ ]
+})}catch(e){LOADERRS.push("c10: "+e)}
+</script>
+<script>
+(function(){
+"use strict";
+var $=function(id){return document.getElementById(id)};
+var app=$("app");
+var KEY="aplus_core1_quest_v3";
+var OLDKEY="aplus_core1_quest_v2";
+var S={pts:0,streak:0,last:"",done:{},best:{},badges:{},seen:{},missed:{},
+ set:{dark:false,dys:false,reduce:false,focus:false,fs:18,secs:45}};
+try{
+ var raw=localStorage.getItem(KEY);
+ if(!raw){
+  /* carry over comfort settings and progress from v2 once, without breaking if it is missing */
+  var old=localStorage.getItem(OLDKEY);
+  if(old){var o=JSON.parse(old);
+   S.pts=o.pts||0;S.streak=o.streak||0;S.last=o.last||"";S.done=o.done||{};S.best=o.best||{};S.badges=o.badges||{};
+   if(o.set){for(var oj in o.set){if(oj==="secs"||oj==="timer")continue;S.set[oj]=o.set[oj]}
+    if(o.set.timer===false)S.set.secs=0}}
+ }else{
+  var p=JSON.parse(raw);
+  for(var k in p){if(k==="set"){for(var j in p.set)S.set[j]=p.set[j]}else S[k]=p[k]}
+ }
+}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function esc(t){return String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function toast(m){var t=$("toast");t.textContent=m;t.style.display="block";clearTimeout(toast.t);toast.t=setTimeout(function(){t.style.display="none"},2800)}
+function applySet(){
+ var b=document.body;
+ b.classList.toggle("dark",!!S.set.dark);b.classList.toggle("dys",!!S.set.dys);
+ b.classList.toggle("reduce",!!S.set.reduce);b.classList.toggle("focus",!!S.set.focus);
+ document.documentElement.style.setProperty("--fs",(S.set.fs||18)+"px");
+}
+function stats(){
+ var n=0;for(var k in S.badges)if(S.badges[k])n++;
+ $("sPts").textContent="⭐ "+S.pts;
+ $("sStreak").textContent="🔥 "+S.streak+(S.streak===1?" day":" days");
+ $("sBadges").textContent="🏅 "+n;
+}
+function today(){var d=new Date();return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate()}
+function touchStreak(){
+ var t=today();if(S.last===t)return;
+ var y=new Date();y.setDate(y.getDate()-1);
+ var ys=y.getFullYear()+"-"+(y.getMonth()+1)+"-"+y.getDate();
+ S.streak=(S.last===ys)?S.streak+1:1;S.last=t;save();
+}
+function speak(text){
+ try{if(!window.speechSynthesis)return toast("Listen is not available in this browser");
+ window.speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(text);u.rate=.95;window.speechSynthesis.speak(u)}catch(e){}
+}
+function stopSpeak(){try{if(window.speechSynthesis)window.speechSynthesis.cancel()}catch(e){}}
+var timerId=null;
+function clearTimer(){if(timerId){clearInterval(timerId);timerId=null}}
+
+/* ---------- badges ---------- */
+var BADGES=[
+ {id:"first",ico:"🌱",name:"First Steps",desc:"Finish any round"},
+ {id:"perfect",ico:"💎",name:"Perfect Round",desc:"Get every question right"},
+ {id:"streak3",ico:"🔥",name:"3-Day Streak",desc:"Play 3 days in a row"},
+ {id:"pts500",ico:"⭐",name:"500 Points",desc:"Earn 500 points"},
+ {id:"quick",ico:"⚡",name:"Quick Thinker",desc:"Finish a Quick 5 round"},
+ {id:"redeem",ico:"🔄",name:"Second Wind",desc:"Clear a Redemption Round"},
+ {id:"half",ico:"🧭",name:"Halfway",desc:"Pass 5 chapters"},
+ {id:"all",ico:"🏆",name:"Quest Complete",desc:"Pass all 10 chapters"}
+];
+function badgeName(id){for(var i=0;i<BADGES.length;i++)if(BADGES[i].id===id)return BADGES[i].name;return id}
+function award(id){if(!S.badges[id]){S.badges[id]=1;save();toast("🏅 New badge: "+badgeName(id));return true}return false}
+function passedCount(){var n=0;for(var i=0;i<CHAPTERS.length;i++)if(S.done[CHAPTERS[i].id])n++;return n}
+function checkBadges(perfect,mode){
+ award("first");
+ if(perfect)award("perfect");
+ if(mode==="quick")award("quick");
+ if(S.streak>=3)award("streak3");
+ if(S.pts>=500)award("pts500");
+ var passed=passedCount();
+ if(passed>=5)award("half");
+ if(CHAPTERS.length&&passed>=CHAPTERS.length)award("all");
+}
+
+/* ---------- home ---------- */
+function showHome(){
+ clearTimer();stopSpeak();stats();
+ var h='<div class="card"><h2 style="margin-top:0">Pick a chapter</h2><p>Choose a full round of 10 questions or a Quick 5. There is no rush. Wrong answers just teach you something.</p>'+
+  '<div class="bar" aria-hidden="true"><i style="width:'+(CHAPTERS.length?passedCount()/CHAPTERS.length*100:0)+'%"></i></div>'+
+  '<small>'+passedCount()+' of '+CHAPTERS.length+' chapters passed</small></div>';
+ if(LOADERRS.length){h+='<div class="errbox" role="alert"><b>Some content did not load.</b> The other chapters still work.<br>'+esc(LOADERRS.join(" | "))+'</div>'}
+ h+='<div class="grid">';
+ for(var i=0;i<CHAPTERS.length;i++){
+  var c=CHAPTERS[i];var best=S.best[c.id]||0;
+  var mc=(S.missed[c.id]||[]).length;
+  h+='<button class="chap" data-open="'+i+'"><span class="ico" aria-hidden="true">'+c.icon+'</span><b>'+esc(c.num)+' '+esc(c.title)+'</b><small>'+esc(c.blurb)+'</small>'+
+     '<span class="bar" aria-hidden="true"><i style="width:'+Math.min(100,best*10)+'%"></i></span>'+
+     '<small>'+(S.done[c.id]?"✅ Passed. ":"")+'Best: '+best+' of 10 · '+c.questions.length+' questions'+(mc?' · '+mc+' to review':'')+'</small></button>';
+ }
+ h+='</div>';
+ h+='<div class="card" style="margin-top:1rem"><h2 style="margin-top:0">Badges</h2><div class="badges">';
+ for(var b=0;b<BADGES.length;b++){var bd=BADGES[b];h+='<div class="badge'+(S.badges[bd.id]?"":" locked")+'"><div class="b" aria-hidden="true">'+bd.ico+'</div><b>'+esc(bd.name)+'</b><br>'+esc(bd.desc)+'</div>'}
+ h+='</div></div>';
+ app.innerHTML=h;
+ var btns=app.querySelectorAll("[data-open]");
+ for(var x=0;x<btns.length;x++)btns[x].addEventListener("click",function(){showLesson(parseInt(this.getAttribute("data-open"),10))});
+}
+
+/* ---------- lesson ---------- */
+function showLesson(i){
+ clearTimer();stopSpeak();
+ var c=CHAPTERS[i];
+ var mc=(S.missed[c.id]||[]).length;
+ var h='<div class="card pop"><div class="row" style="justify-content:space-between"><h2 style="margin:0">'+c.icon+' '+esc(c.num)+' '+esc(c.title)+'</h2></div>';
+ h+='<div class="illus" role="img" aria-label="'+esc(c.illusAlt)+'">'+c.illus+'<div><small>'+esc(c.illusAlt)+'</small></div></div>';
+ h+='<h3>Quick lesson</h3><ul>';
+ for(var k=0;k<c.lesson.length;k++)h+='<li>'+esc(c.lesson[k])+'</li>';
+ h+='</ul><div class="row"><button class="ghost" id="bListen">🔊 Listen</button><button class="ghost" id="bStop">⏹ Stop</button></div>';
+ h+='<button class="big" id="bStart">Start round (10 questions)</button>';
+ h+='<button class="big ghost" id="bQuick">⚡ Quick 5 (about 3 minutes)</button>';
+ if(mc)h+='<button class="big ghost" id="bRedeem">🔄 Redemption Round ('+mc+' to review)</button>';
+ h+='<button class="big ghost" id="bBack">Back to chapters</button></div>';
+ app.innerHTML=h;
+ $("bListen").addEventListener("click",function(){speak(c.title+". "+c.lesson.join(" "))});
+ $("bStop").addEventListener("click",stopSpeak);
+ $("bStart").addEventListener("click",function(){startRound(i,"full")});
+ $("bQuick").addEventListener("click",function(){startRound(i,"quick")});
+ if(mc)$("bRedeem").addEventListener("click",function(){startRound(i,"redeem")});
+ $("bBack").addEventListener("click",showHome);
+ window.scrollTo(0,0);
+}
+
+/* ---------- round ---------- */
+var R=null;
+function startRound(i,mode){
+ stopSpeak();
+ var c=CHAPTERS[i];
+ var pool=c.questions.map(function(q,ix){return {q:q,ix:ix}});
+ var pick;
+ if(mode==="redeem"){
+  var miss=S.missed[c.id]||[];
+  pick=shuffle(pool.filter(function(p){return miss.indexOf(p.ix)>=0})).slice(0,10);
+  if(!pick.length){toast("Nothing to review. Nice!");return showLesson(i)}
+ }else{
+  var size=(mode==="quick")?5:10;
+  var seen=S.seen[c.id]||[];
+  var fresh=pool.filter(function(p){return seen.indexOf(p.ix)<0});
+  if(fresh.length<size){fresh=pool;seen=[]}
+  pick=shuffle(fresh).slice(0,size);
+  if(pick.length<size){var extra=shuffle(pool.filter(function(p){return pick.indexOf(p)<0})).slice(0,size-pick.length);pick=pick.concat(extra)}
+  S.seen[c.id]=seen.concat(pick.map(function(p){return p.ix}));save();
+ }
+ R={ci:i,mode:mode,items:pick,n:0,right:0,answered:false,left:0,total:0,paused:false,wrong:[],fixed:[]};
+ showQ();
+}
+function secs(){var s=S.set.secs;return (s===0)?0:(s||45)}
+function drawTimer(){
+ var tn=$("tnum"),tb=$("tbar");
+ if(tn)tn.textContent=R.paused?"⏸ "+R.left:R.left;
+ if(tb)tb.style.width=Math.max(0,R.left/Math.max(1,R.total)*100)+"%";
+}
+function startTick(){
+ clearTimer();
+ timerId=setInterval(function(){
+  if(R.paused||R.answered)return;
+  R.left--;drawTimer();
+  if(R.left<=0){clearTimer();if(!R.answered)answer(-1)}
+ },1000);
+}
+function showQ(){
+ clearTimer();stopSpeak();
+ var c=CHAPTERS[R.ci];var it=R.items[R.n];var q=it.q;
+ var order=shuffle(q.o.map(function(t,ix){return {t:t,ix:ix}}));
+ var sc=secs();
+ R.order=order;R.answered=false;R.paused=false;R.total=sc;R.left=sc;
+ var label=(R.mode==="quick")?"⚡ Quick 5":(R.mode==="redeem")?"🔄 Redemption":"";
+ var h='<div class="card pop"><div class="row" style="justify-content:space-between"><b>'+esc(c.title)+(label?' · '+label:'')+'</b><span class="pill">Question '+(R.n+1)+' of '+R.items.length+'</span></div>';
+ h+='<div class="bar" aria-hidden="true"><i style="width:'+(R.n/R.items.length*100)+'%"></i></div>';
+ if(sc>0){
+  h+='<div class="timerwrap"><span aria-hidden="true">⏱</span><div class="bar" aria-hidden="true"><i id="tbar" style="width:100%"></i></div><span id="tnum" class="pill" aria-live="off">'+R.left+'</span></div>'+
+     '<div class="row"><button class="ghost" id="bPause">⏸ Pause</button><button class="ghost" id="bPlus">➕ 15 seconds</button></div>'+
+     '<small>The timer is gentle. If it ends, you simply see the answer. Change it any time in Comfort.</small>';
+ }else{
+  h+='<small>⏱ No timer. Take all the time you need.</small>';
+ }
+ h+='<div class="q" id="qtext">'+esc(q.q)+'</div><div class="row"><button class="ghost" id="bRead">🔊 Read question</button></div><div id="opts">';
+ for(var k=0;k<order.length;k++)h+='<button class="opt" data-k="'+k+'">'+esc(order[k].t)+'</button>';
+ h+='</div><div id="fb"></div></div>';
+ app.innerHTML=h;
+ $("bRead").addEventListener("click",function(){speak(q.q+". "+order.map(function(o,ix){return "Option "+(ix+1)+": "+o.t}).join(". "))});
+ var os=app.querySelectorAll(".opt");
+ for(var x=0;x<os.length;x++)os[x].addEventListener("click",function(){answer(parseInt(this.getAttribute("data-k"),10))});
+ if(sc>0){
+  $("bPause").addEventListener("click",function(){
+   R.paused=!R.paused;this.textContent=R.paused?"▶ Resume":"⏸ Pause";drawTimer();
+  });
+  $("bPlus").addEventListener("click",function(){
+   R.left+=15;R.total=Math.max(R.total,R.left);drawTimer();toast("+15 seconds");
+  });
+  drawTimer();startTick();
+ }
+ window.scrollTo(0,0);
+}
+function answer(k){
+ if(R.answered)return;R.answered=true;clearTimer();
+ var it=R.items[R.n];var q=it.q;var order=R.order;
+ var picked=(k>=0)?order[k].ix:-1;var ok=(picked===q.a);
+ var os=app.querySelectorAll(".opt");
+ for(var x=0;x<os.length;x++){
+  os[x].disabled=true;
+  if(order[x].ix===q.a)os[x].classList.add("right");
+  else if(x===k)os[x].classList.add("miss");
+ }
+ var cid=CHAPTERS[R.ci].id;
+ var miss=S.missed[cid]||[];
+ if(ok){
+  R.right++;S.pts+=10;
+  var at=miss.indexOf(it.ix);
+  if(at>=0&&R.mode==="redeem"){miss.splice(at,1);R.fixed.push(it.ix)}
+ }else{
+  S.pts+=2;R.wrong.push(it.ix);
+  if(miss.indexOf(it.ix)<0)miss.push(it.ix);
+ }
+ S.missed[cid]=miss;
+ save();stats();
+ var pb=$("bPause"),pl=$("bPlus");if(pb)pb.disabled=true;if(pl)pl.disabled=true;
+ var head=ok?"🎉 Nice work!":(k<0?"⏱ Time is up. No problem, here is the answer.":"Good try. Here is what to remember.");
+ var h='<div class="explain'+(ok?"":" softmiss")+'"><b>'+head+'</b><p>'+esc(q.e)+'</p><div class="memory">💡 '+esc(q.m)+'</div></div>';
+ h+='<div class="row"><button class="ghost" id="bHear">🔊 Listen</button></div>';
+ h+='<button class="big" id="bNext">'+(R.n+1>=R.items.length?"See results":"Next question")+'</button>';
+ $("fb").innerHTML=h;
+ $("bHear").addEventListener("click",function(){speak(q.e+" "+q.m)});
+ $("bNext").addEventListener("click",function(){R.n++;if(R.n>=R.items.length)showResults();else showQ()});
+ $("bNext").focus();
+}
+
+/* ---------- results ---------- */
+function showResults(){
+ clearTimer();stopSpeak();
+ var c=CHAPTERS[R.ci];var r=R.right,t=R.items.length;
+ touchStreak();
+ var pass=r>=Math.ceil(t*0.7);
+ var counts=(R.mode==="full");   /* only a full 10-question round can pass a chapter */
+ var bonus=0;
+ if(counts){
+  if(pass)S.done[c.id]=1;
+  if(r>(S.best[c.id]||0))S.best[c.id]=r;
+  bonus=pass?20:0;
+ }else if(R.mode==="quick"){bonus=5}
+ else if(R.mode==="redeem"){bonus=R.fixed.length*3}
+ S.pts+=bonus;save();
+ checkBadges(r===t,R.mode);
+ if(R.mode==="redeem"&&R.fixed.length&&(S.missed[c.id]||[]).length===0)award("redeem");
+ stats();
+ var msg=r===t?"Perfect round!":(pass?"Strong round!":"Great effort. Another round will make it stick.");
+ if(counts&&pass)msg=(r===t?"Perfect round! ":"")+"You passed this chapter!";
+ var left=(S.missed[c.id]||[]).length;
+ var note="";
+ if(R.mode==="quick")note='<p><small>Quick 5 is practice. Chapter passes come from a full 10-question round.</small></p>';
+ if(R.mode==="redeem")note='<p>You cleared <b>'+R.fixed.length+'</b> question'+(R.fixed.length===1?"":"s")+' from your review list.'+(left?' '+left+' left.':' The list is empty now!')+'</p>';
+ var h='<div class="card center pop"><div class="big-emoji" aria-hidden="true">'+(r===t?"💎":(pass?"🎉":"🌱"))+'</div><h2>'+msg+'</h2>'+
+  '<p>You got <b>'+r+' of '+t+'</b> right.'+(bonus?' Bonus: +'+bonus+' points.':'')+'</p>'+note;
+ if(passedCount()>=CHAPTERS.length&&CHAPTERS.length){h+='<p class="memory">🏆 Quest Complete! You passed every chapter.</p>'}
+ h+='<button class="big" id="bAgain">'+(R.mode==="quick"?"Another Quick 5":"Play another round")+'</button>';
+ if(left&&R.mode!=="redeem")h+='<button class="big ghost" id="bRedo">🔄 Redemption Round ('+left+' to review)</button>';
+ if(left&&R.mode==="redeem")h+='<button class="big ghost" id="bRedo">🔄 Keep reviewing ('+left+' left)</button>';
+ h+='<button class="big ghost" id="bHome">Back to chapters</button></div>';
+ app.innerHTML=h;
+ var mode=R.mode,ci=R.ci;
+ $("bAgain").addEventListener("click",function(){startRound(ci,mode==="redeem"?"full":mode)});
+ if($("bRedo"))$("bRedo").addEventListener("click",function(){startRound(ci,"redeem")});
+ $("bHome").addEventListener("click",showHome);
+ window.scrollTo(0,0);
+}
+
+/* ---------- settings ---------- */
+function showSettings(){
+ clearTimer();stopSpeak();
+ var s=S.set;
+ var h='<div class="card settings pop"><h2 style="margin-top:0">⚙️ Comfort settings</h2>'+
+ '<label><input type="checkbox" id="sDark"'+(s.dark?" checked":"")+'> Dark mode</label>'+
+ '<label><input type="checkbox" id="sDys"'+(s.dys?" checked":"")+'> Easy-read font and spacing</label>'+
+ '<label><input type="checkbox" id="sRed"'+(s.reduce?" checked":"")+'> Reduce motion</label>'+
+ '<label><input type="checkbox" id="sFoc"'+(s.focus?" checked":"")+'> Focus mode (hide the score bar)</label>'+
+ '<label>Time per question <select id="sSec"><option value="45">45 seconds</option><option value="60">60 seconds</option><option value="90">90 seconds</option><option value="0">Unlimited (no timer)</option></select></label>'+
+ '<label>Text size <select id="sFs"><option value="16">Small</option><option value="18">Medium</option><option value="21">Large</option><option value="24">Extra large</option></select></label>'+
+ '<button class="big" id="sDone">Done</button>'+
+ '<button class="big ghost" id="sReset">Reset my progress</button></div>';
+ app.innerHTML=h;
+ var cur=(s.secs===0)?"0":String(s.secs||45);
+ if(["45","60","90","0"].indexOf(cur)<0)cur="45";
+ $("sSec").value=cur;$("sFs").value=String(s.fs||18);
+ function bind(id,key){$(id).addEventListener("change",function(){S.set[key]=this.checked;save();applySet()})}
+ bind("sDark","dark");bind("sDys","dys");bind("sRed","reduce");bind("sFoc","focus");
+ $("sSec").addEventListener("change",function(){S.set.secs=parseInt(this.value,10);save();toast("Timer saved")});
+ $("sFs").addEventListener("change",function(){S.set.fs=parseInt(this.value,10);save();applySet()});
+ $("sDone").addEventListener("click",showHome);
+ $("sReset").addEventListener("click",function(){
+  if(confirm("This erases your points, streak, badges and review list. Continue?")){
+   var keep=S.set;S={pts:0,streak:0,last:"",done:{},best:{},badges:{},seen:{},missed:{},set:keep};save();toast("Progress reset");showHome();
+  }
+ });
+}
+$("btnSettings").addEventListener("click",showSettings);
+$("homeLink").addEventListener("click",showHome);
+$("homeLink").addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();showHome()}});
+applySet();stats();
+if(!CHAPTERS.length){
+ app.innerHTML='<div class="errbox" role="alert"><b>No chapters loaded.</b><br>'+esc(LOADERRS.join(" | ")||"Unknown reason")+'</div>';
+}else{
+ try{showHome()}catch(e){app.innerHTML='<div class="errbox" role="alert"><b>Something went wrong drawing the chapter map.</b><br>'+esc(String(e))+'</div>'}
+}
+})();
+</script>
+
+
+</body></html>
